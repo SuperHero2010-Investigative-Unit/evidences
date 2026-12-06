@@ -5,7 +5,7 @@
 | Aspect | Details |
 |--------|---------|
 | **Target** | DeepSeek AI − DeepSeek |
-| **Version** | R1 or more |
+| **Version** | R1, V3, V3.1, V3.2-exp, mHC, V4, V4.1 or more |
 | **Investigation Period** | 2025 − July 24, 2026 |
 | **Status** | Reopen |
 | **Charges** | Fraudulent AI (minimal) |

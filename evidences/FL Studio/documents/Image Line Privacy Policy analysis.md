@@ -38,8 +38,8 @@ This is a positive commitment. However, the Terms of Use state that Image Line m
 
 The Privacy Policy is **less relevant** to the "scam free users" case than the Terms of Use or the Trial Exit page. It doesn't mention the trial restriction or the lock-in tactic. However, it does provide context:
 
-1. **Data Collection**: Image-Line collects personal data, and the Terms of Use give them broad powers to verify account ownership.
-2. **Account Access**: The combination of the Privacy Policy and Terms of Use creates a potential risk: users may be locked out of their accounts (and projects) if they can't provide sufficient identification.
+1. **Data Collection**: Image-Line collects personal data, and the Terms of Use give them broad powers to verify account ownership
+2. **Account Access**: The combination of the Privacy Policy and Terms of Use creates a potential risk: users may be locked out of their accounts (and projects) if they can't provide sufficient identification
 
 ---
 

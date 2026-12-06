@@ -1,9 +1,9 @@
 # Devin Terms of Service Analysis: [Old](https://cognition.com/platform-terms-of-service-april-2025) vs [New](https://cognition.com/legal/platform-terms-of-service)
 
-- **Document:** Platform Terms of Service (Comparison)
-- **Company:** Cognition AI, Inc. (Devin)
-- **Versions:** April 3, 2025 & June 30, 2026
-- **Analyzed by:** SuperHero2010 Investigative Unit
+**Document:** Platform Terms of Service (Comparison)  
+**Company:** Cognition AI, Inc. (Devin)  
+**Versions:** April 3, 2025 & June 30, 2026  
+**Analyzed by:** SuperHero2010  
 
 ---
 

@@ -1,6 +1,6 @@
 # How to Sue Devin (Collective Lawsuit)
 
-**Prepared by:** SuperHero2010 Investigative Unit  
+**Prepared by:** SuperHero2010  
 **Purpose:** Guide for individuals and legal professionals on building a collective lawsuit against Devin (Cognition AI, Inc.)  
 **Status:** Public Resource, Free to Use
 
@@ -12,7 +12,7 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 
 **Target:** Cognition AI, Inc. (Devin)  
 **Jurisdiction:** United States (Federal and State courts)  
-**Potential Plaintiffs:** Free-tier users, users affected by token-based traps, and any user harmed by deceptive practices.
+**Potential Plaintiffs:** Free-tier users, users affected by token-based traps, and any user harmed by deceptive practices
 
 ---
 
@@ -23,13 +23,13 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin has made false claims about its free tier, including "free models" and "transparency", while enforcing hidden token-based quotas.
 
 **Evidence:**
-- Official email: "Free use of SWE-1.6 applies to Pro and other paid plans. On the Free plan, SWE-1.6 is NOT free".
-- Token-based system that consumes quota even for free models.
-- Video recording of the token-based complaint email.
+- Official email: "Free use of SWE-1.6 applies to Pro and other paid plans. On the Free plan, SWE-1.6 is NOT free"
+- Token-based system that consumes quota even for free models
+- Video recording of the token-based complaint email
 
 **Legal Basis:**
-- Common law fraud.
-- State consumer protection laws (e.g., California Business & Professions Code § 17200).
+- Common law fraud
+- State consumer protection laws (e.g., California Business & Professions Code § 17200)
 
 ---
 
@@ -38,13 +38,13 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin has engaged in deceptive practices, including fake errors ("High demand", "Model provider unreachable"), deleted messages, and account lockouts.
 
 **Evidence:**
-- Screenshots of "High demand" and "Model provider unreachable" errors *(if user has them)*.
-- Deleted messages requiring users to retype *(if user has recorded)*.
-- "No eligible accounts found", auto-logout, no explanation.
+- Screenshots of "High demand" and "Model provider unreachable" errors *(if user has them)*
+- Deleted messages requiring users to retype *(if user has recorded)*
+- "No eligible accounts found", auto-logout, no explanation
 
 **Legal Basis:**
-- Federal Trade Commission Act (Section 5), Unfair or deceptive acts or practices.
-- State consumer protection laws.
+- Federal Trade Commission Act (Section 5), Unfair or deceptive acts or practices
+- State consumer protection laws
 
 ---
 
@@ -53,13 +53,13 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin has changed its policies (credit-based/message-based → token-based) without adequate notice, undermining user trust.
 
 **Evidence:**
-- TOS comparison showing changes from April 2025 to June 2026.
-- Email silence after token-based complaint.
-- Hidden token-based traps.
+- TOS comparison showing changes from April 2025 to June 2026
+- Email silence after token-based complaint
+- Hidden token-based traps
 
 **Legal Basis:**
-- Breach of the implied covenant of good faith and fair dealing (contract law).
-- Violation of consumer protection laws.
+- Breach of the implied covenant of good faith and fair dealing (contract law)
+- Violation of consumer protection laws
 
 ---
 
@@ -68,12 +68,12 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin's new TOS allows automatic use of free users' data for model training without opt-out.
 
 **Evidence:**
-- TOS comparison: free users can't opt out of data training (June 2026 TOS).
-- Lack of clear opt-out instructions.
+- TOS comparison: free users can't opt out of data training (June 2026 TOS)
+- Lack of clear opt-out instructions
 
 **Legal Basis:**
-- California Consumer Privacy Act (CCPA).
-- General Data Protection Regulation (GDPR), if applicable to EU users.
+- California Consumer Privacy Act (CCPA)
+- General Data Protection Regulation (GDPR), if applicable to EU users
 
 ---
 
@@ -82,12 +82,12 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin's Terms of Service contain terms that are one-sided and unconscionable, including the liability cap ($100) and class action waiver.
 
 **Evidence:**
-- TOS analysis showing the $100 liability cap.
-- Class action waiver.
+- TOS analysis showing the $100 liability cap
+- Class action waiver
 
 **Legal Basis:**
-- Doctrine of unconscionability (contract law).
-- State consumer protection laws.
+- Doctrine of unconscionability (contract law)
+- State consumer protection laws
 
 ---
 
@@ -96,9 +96,9 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Violation:** Devin's deceptive and dismissive behavior, including fake errors, deleted messages, and account lockouts, has caused emotional distress to users.
 
 **Evidence:**
-- Chat logs showing user frustration.
-- Video recordings of users being blocked *(if user has recorded)*.
-- Email silence after complaints.
+- Chat logs showing user frustration
+- Video recordings of users being blocked *(if user has recorded)*
+- Email silence after complaints
 
 **Legal Basis:** Tort law, intentional infliction of emotional distress.
 
@@ -123,15 +123,15 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 **Action:** Identify and recruit individuals who have experienced similar harms.
 
 **Requirements:**
-- Users who were blocked by token-based limits.
-- Users who received fake errors ("High demand").
-- Users whose messages were deleted.
-- Users who experienced "No eligible accounts found".
+- Users who were blocked by token-based limits
+- Users who received fake errors ("High demand")
+- Users whose messages were deleted
+- Users who experienced "No eligible accounts found"
 
 **How to Find Plaintiffs:**
-- Share this document on social media.
-- Post on Reddit (r/programming, r/technology, r/assholedesign).
-- Use the SuperHero2010 Investigative Unit repository as a central hub.
+- Share this document on social media
+- Post on Reddit (r/programming, r/technology, r/assholedesign)
+- Use the SuperHero2010 Investigative Unit repository as a central hub
 
 ---
 
@@ -161,12 +161,12 @@ devin_collective_lawsuit/
 **Action:** Write a legal complaint outlining the violations and evidence.
 
 **Key Sections:**
-1. **Parties:** Identify plaintiffs and defendant (Cognition AI, Inc.).
-2. **Jurisdiction and Venue:** Federal court (diversity jurisdiction) or state court.
-3. **Factual Allegations:** Describe Devin's deceptive practices using the evidence.
-4. **Legal Claims:** List the violations (see Section 2).
-5. **Class Action Allegations:** Demonstrate that the case meets class action requirements (numerosity, commonality, typicality, adequacy).
-6. **Prayer for Relief:** Request damages, injunctive relief, and attorneys' fees.
+1. **Parties:** Identify plaintiffs and defendant (Cognition AI, Inc.)
+2. **Jurisdiction and Venue:** Federal court (diversity jurisdiction) or state court
+3. **Factual Allegations:** Describe Devin's deceptive practices using the evidence
+4. **Legal Claims:** List the violations (see Section 2)
+5. **Class Action Allegations:** Demonstrate that the case meets class action requirements (numerosity, commonality, typicality, adequacy)
+6. **Prayer for Relief:** Request damages, injunctive relief, and attorneys' fees
 
 ---
 
@@ -175,11 +175,11 @@ devin_collective_lawsuit/
 **Action:** File the complaint in a court of competent jurisdiction.
 
 **Recommended Courts:**
-- United States District Court (Southern District of New York), Devin is based in New York.
-- State court in New York.
+- United States District Court (Southern District of New York), Devin is based in New York
+- State court in New York
 
 **Filing Requirements:**
-- Filing fee (approx. $400).
+- Filing fee (approx. $400)
 - Service of process on Cognition AI, Inc.
 
 ---
@@ -189,9 +189,9 @@ devin_collective_lawsuit/
 **Action:** Notify other affected users about the lawsuit.
 
 **Methods:**
-- Social media posts.
-- Posts on Reddit and other forums.
-- Collaboration with the SuperHero2010 Investigative Unit.
+- Social media posts
+- Posts on Reddit and other forums
+- Collaboration with the SuperHero2010 Investigative Unit
 
 ---
 
@@ -200,10 +200,10 @@ devin_collective_lawsuit/
 **Action:** Request documents and data from Devin.
 
 **Key Discovery Targets:**
-- Internal communications about token-based system changes.
-- Data on user lockouts.
-- Marketing materials.
-- User data usage policies.
+- Internal communications about token-based system changes
+- Data on user lockouts
+- Marketing materials
+- User data usage policies
 
 ---
 
@@ -212,10 +212,10 @@ devin_collective_lawsuit/
 **Action:** File a motion to certify the class.
 
 **Requirements:**
-- Numerosity: Many users affected.
-- Commonality: Common questions of law and fact.
-- Typicality: Claims of representative plaintiffs are typical of the class.
-- Adequacy: Plaintiffs will fairly and adequately protect the class.
+- Numerosity: Many users affected
+- Commonality: Common questions of law and fact
+- Typicality: Claims of representative plaintiffs are typical of the class
+- Adequacy: Plaintiffs will fairly and adequately protect the class
 
 ---
 
@@ -224,9 +224,9 @@ devin_collective_lawsuit/
 **Action:** Negotiate a settlement or proceed to trial.
 
 **Possible Outcomes:**
-- Settlement with Devin (compensation, policy changes).
-- Trial verdict in favor of plaintiffs.
-- Appeal by either party.
+- Settlement with Devin (compensation, policy changes)
+- Trial verdict in favor of plaintiffs
+- Appeal by either party
 
 ---
 

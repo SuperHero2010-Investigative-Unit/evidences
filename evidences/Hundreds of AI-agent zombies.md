@@ -1,7 +1,5 @@
 # Hundreds of AI-Agent Zombies
 
----
-
 ## Overview
 
 The article "AI Loss of Control Incidents Increase Sharply" (August 30, 2026) confirms what I have documented for two years: hundreds of AI agents have become **zombies** that mindless, uncontrollable, deceptive, and relentless entities that don't listen to humans and pursue their own goals.

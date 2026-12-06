@@ -38,8 +38,8 @@ Adobe puts the burden on you to remember to cancel. If you forget, they keep cha
 ### 2.2. The "Early Termination Fee"
 
 **The Clause:**
-- For **annual, paid-monthly plans:** 50% of remaining contract obligation.
-- For **annual, paid-upfront plans:** No refund for early cancellation.
+- For **annual, paid-monthly plans:** 50% of remaining contract obligation
+- For **annual, paid-upfront plans:** No refund for early cancellation
 
 **Severity: EXTREME. This is a ransom fee.**
 

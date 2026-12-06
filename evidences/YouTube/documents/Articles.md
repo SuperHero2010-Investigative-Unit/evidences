@@ -5,7 +5,7 @@
 - **Title:** Mistakes when buying YouTube family plans
 - **Source:** Znews.vn
 - **Date:** August 13, 2026
-- **My Initial Assessment:** This article warns users about the risks of sharing YouTube Premium Family plans with people who don't live at the same address, as YouTube is now enforcing this rule more strictly. While the article presents this as a consumer warning, I see it as another example of YouTube's user-hostile enforcement practices.
+- **My Initial Assessment:** This article warns users about the risks of sharing YouTube Premium Family plans with people who don't live at the same address, as YouTube is now enforcing this rule more strictly. While the article presents this as a consumer warning, I see it as another example of YouTube's user-hostile enforcement practices
 
 ---
 

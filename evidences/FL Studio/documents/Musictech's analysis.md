@@ -40,9 +40,9 @@ This is a **significant limitation**. FL Studio is optimized for electronic musi
 
 The review **doesn't mention** the free trial restriction at all. This is a **major omission**:
 
-- It doesn't warn users that they can't reopen saved projects in the trial.
-- It doesn't mention that users will be locked out of their work.
-- It presents FL Studio as a purely positive experience.
+- It doesn't warn users that they can't reopen saved projects in the trial
+- It doesn't mention that users will be locked out of their work
+- It presents FL Studio as a purely positive experience
 
 **This omission is significant.** The review is promotional rather than critical. It highlights the strengths but ignores the weaknesses that affect users like you.
 

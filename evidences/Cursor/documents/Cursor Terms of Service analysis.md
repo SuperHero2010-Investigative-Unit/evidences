@@ -1,9 +1,9 @@
 # Cursor [Terms of Service](https://cursor.com/terms-of-service): Analysis
 
-- **Document:** Terms of Service
-- **Company:** Anysphere, Inc. (Cursor)
-- **Last Updated:** January 13, 2026
-- **Analyzed by:** SuperHero2010 Investigative Unit
+**Document:** Terms of Service  
+**Company:** Anysphere, Inc. (Cursor)  
+**Last Updated:** January 13, 2026  
+**Analyzed by:** SuperHero2010  
 
 ---
 
@@ -46,7 +46,7 @@ The Cursor Terms of Service (TOS) is a standard legal document that governs the 
 
 **Relevance to My Experience/Investigation:**
 - When I documented that SWE-1.6 Slow generated incorrect code or wasted quota, Cursor can simply point to this clause and say: *"We told you it might be wrong."*
-- This doesn't excuse deceptive policies like hidden limits or silent cuts, but it protects them from liability for AI mistakes.
+- This doesn't excuse deceptive policies like hidden limits or silent cuts, but it protects them from liability for AI mistakes
 
 **Verdict: Standard, but convenient for Cursor**
 
@@ -62,8 +62,8 @@ The Cursor Terms of Service (TOS) is a standard legal document that governs the 
 - This is a common clause in SaaS agreements, but it effectively leaves free users with zero leverage
 
 **Relevance to My Experience/Investigation:**
-- If I or other users suffer financial loss due to hidden limits or deceptive policies, they/I can't claim significant damages.
-- This is why collective action (lawsuits, public pressure) is more effective than individual legal claims.
+- If I or other users suffer financial loss due to hidden limits or deceptive policies, they/I can't claim significant damages
+- This is why collective action (lawsuits, public pressure) is more effective than individual legal claims
 
 **Verdict: Severely Limiting for Users and Me**
 
@@ -118,7 +118,7 @@ If a class action lawsuit is certified, Cursor could face significant penalties,
 
 **Relevance to My Investigation:**
 - My investigation doesn't involve reverse-engineering Cursor's code, so this clause doesn't directly affect my documentation
-- However, if Cursor wanted to, they could attempt to argue that documenting their policies violates the "use restrictions", though this would be a weak argument.
+- However, if Cursor wanted to, they could attempt to argue that documenting their policies violates the "use restrictions", though this would be a weak argument
 
 **Verdict: Broad, but unlikely to affect my investigation**
 
@@ -134,7 +134,7 @@ If a class action lawsuit is certified, Cursor could face significant penalties,
 
 **Relevance to My Experience/Investigation:**
 - This clause supports my argument that the code I generated with Cursor is mine, not to Cursor
-- However, it doesn't address hidden limits or deceptive policies.
+- However, it doesn't address hidden limits or deceptive policies
 
 **Verdict: Favorable for Users**
 

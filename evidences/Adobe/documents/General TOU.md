@@ -3,7 +3,7 @@
 - **Document:** General Terms of Use
 - **Company:** Adobe Inc.
 - **Last Updated:** June 18, 2024
-- **Analyzed by:** SuperHero2010 Investigative Unit
+- **Analyzed by:** SuperHero2010  
 
 ---
 

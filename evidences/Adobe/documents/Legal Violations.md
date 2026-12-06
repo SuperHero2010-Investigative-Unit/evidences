@@ -1,7 +1,5 @@
 # Adobe: Legal Violations
 
----
-
 ## Overview
 
 This document lists the legal and regulatory violations I have identified in Adobe's practices, based on my analysis of their Terms of Service, Subscription and Cancellation Terms, Privacy Policy, and enforcement practices.

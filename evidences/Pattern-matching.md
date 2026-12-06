@@ -2,7 +2,7 @@
 
 **Author:** SuperHero2010  
 **Date:** October 2026  
-**Status:** Public Document 
+**Status:** Public Document  
 
 ---
 
@@ -150,8 +150,6 @@ User gives up
 
 # Pattern-matching: The Root Cause of AI Code Corruption 
 
----
-
 ## 1. Definition
 
 **Pattern-matching** is the method AI coding tools use to find and replace code based on pre-made templates (patterns). It DOESN'T understand what the code does, it only knows how code "usually looks".
@@ -178,36 +176,39 @@ User gives up
 ### Original Code (Haxe, valid):
 
 ```haxe
-function ready(a:Float):Bool {
-    if (a % 2 != 0) return false;
-    return true;
+if (showAfter) {
+	if (!showAgain && !canBeHit) {
+        showAgain = true;
+        lDist = []; dist = [];
+        lDist.resize(8); dist.resize(8);
+        timeout = nanoPosition ? haxe.Timer.stamp() : haxe.Timer.stamp();
+    }
 }
-public var a:Float = 1;
-if ready(a) trace("Ready");
-else trace("Not ready yet");
+// Fix: Only spawn notes when they're within reasonable time window
+if (isCanPass && (!optimizeSpawnNote || (!noteJudge && canBeHit))) {
+    dunceNote = targetNote;
+	notes.add(dunceNote);
+	strumGroup = dunceNote.mustPress ? playerStrums : opponentStrums;
+    // Other codes...
+}
 ```
 
 ### After Pattern-Matching (Windsurf):
 
 ```haxe
-function ready(a:Float):Bool {
-    if (a % 2 != 0) return false;
-    return true;
-
-if ready(a) {
-    trace("Ready");
-    trace("Go!");
-} else trace("Not ready yet");
+if (showAfter) {
+	if (!showAgain && !canBeHit) {
+    notes.add(dunceNote);
+	strumGroup = dunceNote.mustPress ? playerStrums : opponentStrums;
 ```
 
 ### Damage:
 
 | # | Damage | Severity |
 |---|--------|----------|
-| 1 | Code INJECTED inside function | High |
+| 1 | Code DELETED inside condition | High |
 | 2 | Missing `}` → can't compile | High |
-| 3 | Unintended `trace("Go!")` added | Medium |
-| 4 | Else branch inserted where none existed | Medium |
+| 3 | Almost whole condition block is deleted | High |
 
 > *"The AI didn't understand the code. It only saw a pattern and replaced it at the wrong position."*
 

@@ -146,9 +146,9 @@ A **collective lawsuit (class action)** overcomes these barriers by:
 ### Recommended Focus
 
 The **strongest claim** is **False Advertising / Unfair Commercial Practices** because:
-- The contradiction between marketing ("fully functionable") and reality (can't reopen saved projects) is clear.
-- This claim doesn't require users to have paid money (damages are based on time and effort invested).
-- EU consumer protection laws are favorable to this type of claim.
+- The contradiction between marketing ("fully functionable") and reality (can't reopen saved projects) is clear
+- This claim doesn't require users to have paid money (damages are based on time and effort invested)
+- EU consumer protection laws are favorable to this type of claim
 
 ---
 
@@ -229,14 +229,14 @@ The **strongest claim** is **False Advertising / Unfair Commercial Practices** b
 
 ### Structure the Legal Argument
 
-1. **Introduction**: Image-Line markets FL Studio as "fully functionable" in its free version.
-2. **The Reality**: The free version blocks users from reopening saved projects.
-3. **The Contradiction**: The marketing language is misleading and deceptive.
-4. **The Harm**: Users invest time and effort, only to be locked out of their own work.
-5. **The Intent**: The Trial Exit page confirms the restriction is deliberate.
-6. **The Pattern**: Paid users are also affected, showing a systemic issue.
-7. **Legal Violations**: False advertising, unfair commercial practices, unconscionable terms.
-8. **Prayer for Relief**: Compensation for time/effort, removal of the restriction, injunctive relief.
+1. **Introduction**: Image-Line markets FL Studio as "fully functionable" in its free version
+2. **The Reality**: The free version blocks users from reopening saved projects
+3. **The Contradiction**: The marketing language is misleading and deceptive
+4. **The Harm**: Users invest time and effort, only to be locked out of their own work
+5. **The Intent**: The Trial Exit page confirms the restriction is deliberate
+6. **The Pattern**: Paid users are also affected, showing a systemic issue
+7. **Legal Violations**: False advertising, unfair commercial practices, unconscionable terms
+8. **Prayer for Relief**: Compensation for time/effort, removal of the restriction, injunctive relief
 
 ---
 

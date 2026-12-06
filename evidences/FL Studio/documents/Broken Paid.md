@@ -54,8 +54,8 @@ Either way, the user experience is **frustrating and anti-consumer**.
 
 This forum post adds a new dimension to the case:
 
-1. **Free users** are trapped by the trial restriction.
-2. **Paid users** are trapped by licensing bugs and poor support.
+1. **Free users** are trapped by the trial restriction
+2. **Paid users** are trapped by licensing bugs and poor support
 
 This suggests that FL Studio's licensing system **isn't user-friendly at any level**. Users are either locked out of their work or locked out of the content they paid for.
 

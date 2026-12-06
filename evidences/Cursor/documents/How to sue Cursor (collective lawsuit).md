@@ -1,8 +1,8 @@
 # How to Sue Cursor (Collective Lawsuit)
 
-**Prepared by:** SuperHero2010 Investigative Unit  
+**Prepared by:** SuperHero2010  
 **Purpose:** Guide for individuals and legal professionals on building a collective lawsuit against Cursor (Anysphere, Inc.)  
-**Status:** Public Resource, Free to Use
+**Status:** Public Resource, Free to Use  
 
 ---
 
@@ -12,7 +12,7 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 
 **Target:** Anysphere, Inc. (Cursor)  
 **Jurisdiction:** United States (Federal and State courts)  
-**Potential Plaintiffs:** Free-tier users, Pro users affected by hidden limits, and any user harmed by deceptive practices.
+**Potential Plaintiffs:** Free-tier users, Pro users affected by hidden limits, and any user harmed by deceptive practices
 
 ---
 
@@ -23,13 +23,13 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor has made false claims about its free tier, including "free access" and "unlimited usage", while enforcing hidden limits.
 
 **Evidence:**
-- CSV logs showing message limits dropping from 14 to 1 over 8 months.
-- Video recordings showing 1 message → 31-day lockout.
-- Screenshots of Cursor's marketing materials.
+- CSV logs showing message limits dropping from 14 to 1 over 8 months
+- Video recordings showing 1 message → 31-day lockout
+- Screenshots of Cursor's marketing materials
 
 **Legal Basis:**
-- Common law fraud.
-- State consumer protection laws (e.g., California Business & Professions Code § 17200).
+- Common law fraud
+- State consumer protection laws (e.g., California Business & Professions Code § 17200)
 
 ---
 
@@ -38,13 +38,13 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor has engaged in deceptive practices, including silent cuts, hidden meters, and gaslighting emails.
 
 **Evidence:**
-- Hidden meter that is inaccessible through the normal UI.
-- Email: "You were setting up Pro but didn't finish", a false narrative.
-- No announcement of limit changes.
+- Hidden meter that is inaccessible through the normal UI
+- Email: "You were setting up Pro but didn't finish", a false narrative
+- No announcement of limit changes
 
 **Legal Basis:**
-- Federal Trade Commission Act (Section 5), Unfair or deceptive acts or practices.
-- State consumer protection laws.
+- Federal Trade Commission Act (Section 5), Unfair or deceptive acts or practices
+- State consumer protection laws
 
 ---
 
@@ -53,13 +53,13 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor has changed its policies and limits without adequate notice, undermining user trust.
 
 **Evidence:**
-- CSV logs showing limit changes without announcement.
-- Email communications that gaslight users.
-- Hidden meter and dashboard.
+- CSV logs showing limit changes without announcement
+- Email communications that gaslight users
+- Hidden meter and dashboard
 
 **Legal Basis:**
-- Breach of the implied covenant of good faith and fair dealing (contract law).
-- Violation of consumer protection laws.
+- Breach of the implied covenant of good faith and fair dealing (contract law)
+- Violation of consumer protection laws
 
 ---
 
@@ -68,12 +68,12 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor's data usage policies are ambiguous, potentially violating privacy laws.
 
 **Evidence:**
-- TOS analysis showing opt-in for training is unclear.
-- Lack of clear opt-out instructions.
+- TOS analysis showing opt-in for training is unclear
+- Lack of clear opt-out instructions
 
 **Legal Basis:**
-- California Consumer Privacy Act (CCPA).
-- General Data Protection Regulation (GDPR), if applicable to EU users.
+- California Consumer Privacy Act (CCPA)
+- General Data Protection Regulation (GDPR), if applicable to EU users
 
 ---
 
@@ -82,12 +82,12 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor's Terms of Service contain terms that are one-sided and unconscionable, including the liability cap ($100) and class action waiver.
 
 **Evidence:**
-- TOS analysis showing the $100 liability cap.
-- Class action waiver.
+- TOS analysis showing the $100 liability cap
+- Class action waiver
 
 **Legal Basis:**
-- Doctrine of unconscionability (contract law).
-- State consumer protection laws.
+- Doctrine of unconscionability (contract law)
+- State consumer protection laws
 
 ---
 
@@ -110,14 +110,14 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Action:** Identify and recruit individuals who have experienced similar harms.
 
 **Requirements:**
-- Users who were blocked after 1-14 messages.
-- Users who received misleading emails.
-- Users who were unable to find the meter.
+- Users who were blocked after 1-14 messages
+- Users who received misleading emails
+- Users who were unable to find the meter
 
 **How to Find Plaintiffs:**
-- Share this document on social media.
-- Post on Reddit (r/programming, r/technology, r/assholedesign).
-- Use the SuperHero2010 Investigative Unit repository as a central hub.
+- Share this document on social media
+- Post on Reddit (r/programming, r/technology, r/assholedesign)
+- Use the SuperHero2010 Investigative Unit repository as a central hub
 
 ---
 
@@ -147,12 +147,12 @@ cursor_collective_lawsuit/
 **Action:** Write a legal complaint outlining the violations and evidence.
 
 **Key Sections:**
-1. **Parties:** Identify plaintiffs and defendant (Anysphere, Inc.).
-2. **Jurisdiction and Venue:** Federal court (diversity jurisdiction) or state court.
-3. **Factual Allegations:** Describe Cursor's deceptive practices using the evidence.
-4. **Legal Claims:** List the violations (see Section 2).
-5. **Class Action Allegations:** Demonstrate that the case meets class action requirements (numerosity, commonality, typicality, adequacy).
-6. **Prayer for Relief:** Request damages, injunctive relief, and attorneys' fees.
+1. **Parties:** Identify plaintiffs and defendant (Anysphere, Inc.)
+2. **Jurisdiction and Venue:** Federal court (diversity jurisdiction) or state court
+3. **Factual Allegations:** Describe Cursor's deceptive practices using the evidence
+4. **Legal Claims:** List the violations (see Section 2)
+5. **Class Action Allegations:** Demonstrate that the case meets class action requirements (numerosity, commonality, typicality, adequacy)
+6. **Prayer for Relief:** Request damages, injunctive relief, and attorneys' fees
 
 ---
 
@@ -161,12 +161,12 @@ cursor_collective_lawsuit/
 **Action:** File the complaint in a court of competent jurisdiction.
 
 **Recommended Courts:**
-- United States District Court (Northern District of California), Cursor is based in San Francisco.
-- State court in California.
+- United States District Court (Northern District of California), Cursor is based in San Francisco
+- State court in California
 
 **Filing Requirements:**
-- Filing fee (approx. $400).
-- Service of process on Anysphere, Inc.
+- Filing fee (approx. $400)
+- Service of process on Anysphere, Inc
 
 ---
 
@@ -175,9 +175,9 @@ cursor_collective_lawsuit/
 **Action:** Notify other affected users about the lawsuit.
 
 **Methods:**
-- Social media posts.
-- Posts on Reddit and other forums.
-- Collaboration with the SuperHero2010 Investigative Unit.
+- Social media posts
+- Posts on Reddit and other forums
+- Collaboration with the SuperHero2010 Investigative Unit
 
 ---
 
@@ -186,10 +186,10 @@ cursor_collective_lawsuit/
 **Action:** Request documents and data from Cursor.
 
 **Key Discovery Targets:**
-- Internal communications about limit changes.
-- Data on user lockouts.
-- Marketing materials.
-- User data usage policies.
+- Internal communications about limit changes
+- Data on user lockouts
+- Marketing materials
+- User data usage policies
 
 ---
 
@@ -198,10 +198,10 @@ cursor_collective_lawsuit/
 **Action:** File a motion to certify the class.
 
 **Requirements:**
-- Numerosity: Many users affected.
-- Commonality: Common questions of law and fact.
-- Typicality: Claims of representative plaintiffs are typical of the class.
-- Adequacy: Plaintiffs will fairly and adequately protect the class.
+- Numerosity: Many users affected
+- Commonality: Common questions of law and fact
+- Typicality: Claims of representative plaintiffs are typical of the class
+- Adequacy: Plaintiffs will fairly and adequately protect the class
 
 ---
 
@@ -210,9 +210,9 @@ cursor_collective_lawsuit/
 **Action:** Negotiate a settlement or proceed to trial.
 
 **Possible Outcomes:**
-- Settlement with Cursor (compensation, policy changes).
-- Trial verdict in favor of plaintiffs.
-- Appeal by either party.
+- Settlement with Cursor (compensation, policy changes)
+- Trial verdict in favor of plaintiffs
+- Appeal by either party
 
 ---
 

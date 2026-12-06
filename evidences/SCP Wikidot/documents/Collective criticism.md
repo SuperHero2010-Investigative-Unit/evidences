@@ -5,9 +5,9 @@
 Collective criticism is a strategy where multiple users raise concerns about the same issue to platform administrators, moderators, or staff. The goal is to draw attention to a problem that has been ignored or dismissed by individual voices.
 
 **The principle is simple:**
-- One voice is a complaint.
-- Many voices are a pattern.
-- A flood of voices is undeniable.
+- One voice is a complaint
+- Many voices are a pattern
+- A flood of voices is undeniable
 
 When the volume of criticism reaches a critical mass, platform staff and administrators are forced to acknowledge the issue and respond. This isn't about harassment or brigading, it's about using the existing reporting system to its full capacity.
 
@@ -97,9 +97,9 @@ The following rules and policies are the most common targets for collective crit
 Collective criticism isn't a guarantee of change. It's a tool. Like any tool, it must be used correctly.
 
 **Key Takeaway:**
-- One voice is a signal.
-- Many voices are a movement.
-- A flood of voices is undeniable.
+- One voice is a signal
+- Many voices are a movement
+- A flood of voices is undeniable
 
 When the numbers are large enough, platforms are forced to respond. They can't ignore a flood of criticism. They can't dismiss a chorus of voices. They must listen.
 

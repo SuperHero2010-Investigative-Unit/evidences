@@ -52,7 +52,6 @@ The company wins
 | Adobe | Generic support responses | Ignored user complaints |
 | Roblox VNG | AI bots | Ignored user tickets |
 | Microsoft | AI bots | Ignored user tickets |
-| KRAFTON | Apology without action | Ignored evidence |
 
 ---
 

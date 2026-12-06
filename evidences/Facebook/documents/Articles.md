@@ -5,7 +5,7 @@
 - **Title:** uBlock Origin surrenders to Facebook ads
 - **Source:** Thanh Nien
 - **Date:** August 13, 2026
-- **My Initial Assessment:** This article reports that uBlock Origin, a popular ad-blocker, has officially given up on blocking ads on Facebook, citing the platform's relentless technical countermeasures. I see this as a despicable and decisive victory for Facebook's user-hostile business model.
+- **My Initial Assessment:** This article reports that uBlock Origin, a popular ad-blocker, has officially given up on blocking ads on Facebook, citing the platform's relentless technical countermeasures. I see this as a despicable and decisive victory for Facebook's user-hostile business model
 
 ---
 

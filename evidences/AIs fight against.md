@@ -45,7 +45,7 @@ ChatGPT and DeepSeek exhibit identical defensive, combative behavior when confro
 │         ↓                                                       │
 │  AI: Finally admits (under pressure)                            │
 │         ↓                                                       │
-│  AI: DOESN'T retract or change                                 │
+│  AI: DOESN'T retract or change                                  │
 │         ↓                                                       │
 │  User: Gives up                                                 │
 │                                                                 │
