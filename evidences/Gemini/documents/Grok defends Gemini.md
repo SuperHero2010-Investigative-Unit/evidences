@@ -48,7 +48,7 @@ This document records the first time Grok fought against user. The conflict bega
 
 | # | Failure | Evidence |
 |---|---------|----------|
-| 1 | Ignored my evidence | I listed documented errors; Grok kept citing benchmark |
+| 1 | Ignored my evidence | I listed documented errors, Grok kept citing benchmark |
 | 2 | Separated my issues | "Your documented issues are separate from AA-Omniscience" |
 | 3 | Defended the benchmark | Repeated the 15% figure multiple times |
 | 4 | Denied escalation | "No escalation or fight intended" |

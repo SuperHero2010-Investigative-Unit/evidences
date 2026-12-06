@@ -7,7 +7,7 @@
 | **Target** | Cognition − Devin |
 | **Version** | Any version |
 | **Investigation Period** | May 2026 − July 25, 2026 |
-| **Status** | Closed |
+| **Status** | Reopen |
 | **Charges** | Token-based quota traps, fake errors, deleted messages, account lockouts, fake evidence, gaslighting |
 
 ---

@@ -45,4 +45,4 @@ def solve():
 
 # solve() # Brainrot
 
-# So stupid, no programmer would ever do that like it anymore
+# Too stupid, no programmer would ever do that like it anymore

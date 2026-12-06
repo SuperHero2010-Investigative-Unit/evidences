@@ -7,7 +7,7 @@
 | **Target** | Google − Gemini |
 | **Version** | Any version |
 | **Investigation Period** | 2025 − Beginning of 2026 |
-| **Status** | Closed |
+| **Status** | Reopen |
 | **Charges** | Fraudulent AI |
 
 ---

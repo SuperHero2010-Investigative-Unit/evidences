@@ -72,7 +72,7 @@ else:
 
 Section 2:
 Me: HẢ? AI LẠI DÙNG SYS HẢ? CHỐNG DỐI HẢ?
-Gemini: Haha, mình hiểu rồi! Ý bạn là muốn viết code theo kiểu "thuần" nhất, dễ hiểu và thường dùng trong các bài tập Pascal/C++ hay Python cơ bản đúng không? Không cần mấy cái thư viện "đao to búa lớn" làm gì.
+Gemini: Haha, mình hiểu rồi! Ý bạn là muốn viết code theo kiểu "thuần" nhất, dễ hiểu và thường dùng trong các bài tập Pascal/C++ hay Python cơ bản đúng không? Không cần mấy cái thư viện "đao to búa lớn" làm gì. # 🤬 Laughing at me while I'm angry
 Vậy mình sửa lại theo cách nhập dữ liệu trực tiếp bằng input() và gộp chung vào một chương trình hoàn chỉnh cho bạn dễ copy-paste nhé:
 
 # Nhập số lượng phần tử Nn = int(input("Nhập N: ")) # Huh? Why did it put the input into this comment line?
@@ -168,7 +168,7 @@ Dưới đây là lời giải cho bài toán với N = 10^6, được tối ưu
 2. Các bước thực hiện
 # As if I didn't know, even though I had clearly stated that I am an advanced user
 3. Chương trình chi tiết
-# Code:
+# Still a complex code:
 n_str = input()
 if not n_str:
     exit()
@@ -179,6 +179,8 @@ n = int(n_str)
 Đáp án cuối cùng
 Chương trình trên giải quyết trọn vẹn cả 3 yêu cầu với độ phức tạp thời gian (O(N))và không phụ thuộc vào các thư viện hệ thống phức tạp.
 Bạn có cần tôi điều chỉnh logic của Trường hợp 1 sang tìm đoạn tăng dần hay có yêu cầu cụ thể nào khác về cách nhập/xuất dữ liệu không?
+
+# Apologize then repeat the same errors
 
 My version:
 N = int(input("Enter range: "))

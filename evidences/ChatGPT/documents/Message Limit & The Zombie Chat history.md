@@ -16,7 +16,8 @@ This document records the full history of the message limit and the Zombie Chat 
 | GPT-5.1 | 8 messages | GPT-5 mini | 5 hours | Documented (legacy error repeated) |
 | GPT-5.2 | 24 messages | GPT-5 mini | 9 hours | Documented |
 | GPT-5.6 | 40 messages | GPT-5 mini | Unknown | Documented |
-| GPT-6 | 5-15 messages | GPT mini | Unknown | Confirmed |
+| GPT-6 | 5-15 messages | Blocked | Unknown | Documented |
+| GPT-6 | 11 messages | Blocked | Unknown | Confirmed |
 
 ---
 
@@ -36,6 +37,8 @@ GPT-5.2: 24 messages
 GPT-5.6: 40 messages
     ↓
 GPT-6: 5-15 messages (LEGACY ERROR REPEATED AGAIN)
+    ↓
+GPT-6: 11 messages (EVEN MORE BUFF FOR LEGACY ERROR)
 ```
 
 ---
@@ -81,11 +84,23 @@ GPT-6: 5-15 messages (LEGACY ERROR REPEATED AGAIN)
 
 ---
 
-### Zombie Chat V2.6 (GPT-6)
+### Zombie Chat V2.6 (Context limit) (GPT-6)
 
 | Aspect | Details |
 |--------|---------|
 | Trigger | 5-15 messages |
+| Behavior | Read-only |
+| Can continue? | No |
+| Can delete? | Yes |
+| Status | Documented |
+
+---
+
+### Zombie Chat V2.6.1 (Context limit) (GPT-6)
+
+| Aspect | Details |
+|--------|---------|
+| Trigger | 11 messages |
 | Behavior | Read-only |
 | Can continue? | No |
 | Can delete? | Yes |
@@ -119,20 +134,26 @@ Zombie Chat V2.6 (GPT-6)
 5-15 messages → read-only
     ↓
 V1.0 RETURNS WITH A 4×-20× MORE AGGRESSIVE TRIGGER
+    ↓
+Zombie Chat V2.6.1 (GPT-6)
+    ↓
+11 messages → read-only
+    ↓
+LEGACY ERROR IS BUFFED WITH A ~1.36× MORE AGGRESSIVE TRIGGER THAN V2.6
 ```
 
 ---
 
-## The Comparison: V1.0 vs V2.6
+## The Comparison: V1.0 vs V2.6.1
 
-| Aspect | V1.0 | V2.6 |
+| Aspect | V1.0 | V2.6.1 |
 |--------|------|------|
 | Behavior | Read-only | Read-only |
-| Trigger | 60-100 messages | 5-15 messages |
+| Trigger | 60-100 messages | 11 messages |
 | Can continue? | No | No |
 | Can delete? | Yes | Yes |
 | Version | GPT-4 | GPT-6 |
-| Aggressiveness | Baseline | 4×-20× more |
+| Aggressiveness | Baseline | ~5.45× - ~9.09× more |
 
 ---
 
@@ -144,6 +165,7 @@ V1.0 RETURNS WITH A 4×-20× MORE AGGRESSIVE TRIGGER
 | GPT-5 | Zombie Chat V2.0 | Fixed |
 | GPT-5.6 | Zombie Chat V2.5 | Fixed in GPT-6 |
 | GPT-6 | Zombie Chat V2.6 | V1.0 returns |
+| GPT-6 | Zombie Chat V2.6.1 | Buffed limit |
 
 **OpenAI fixes one error, then reintroduces it in a later version.**
 
@@ -153,7 +175,7 @@ V1.0 RETURNS WITH A 4×-20× MORE AGGRESSIVE TRIGGER
 
 | Impact | Description |
 |--------|-------------|
-| Wasted time | Chats lock after 5-15 messages |
+| Wasted time | Chats lock after 11 messages |
 | Lost context | Cannot continue the conversation |
 | Frustration | Users must start over |
 | No workaround | Read-only is permanent |
@@ -170,7 +192,8 @@ V1.0 RETURNS WITH A 4×-20× MORE AGGRESSIVE TRIGGER
 | Zombie Chat V1.0 | Documented |
 | Zombie Chat V2.0 | Documented |
 | Zombie Chat V2.5 | Documented |
-| Zombie Chat V2.6 | Confirmed |
+| Zombie Chat V2.6 | Documented |
+| Zombie Chat V2.6.1 | Confirmed |
 | The pattern | Full circle |
 | The truth | Documented |
 
@@ -178,7 +201,7 @@ V1.0 RETURNS WITH A 4×-20× MORE AGGRESSIVE TRIGGER
 
 ## Conclusion
 
-This document records the full history of the message limit and the Zombie Chat error. The message limit was nerfed across versions. The Zombie Chat evolved from V1.0 to V2.6. The legacy error returned in GPT-6. The trigger changed from 60-100 messages to 5-15 messages. The behavior is the same: read-only. OpenAI fixed the error, then reintroduced it. The pattern is full circle. The truth is documented.
+This document records the full history of the message limit and the Zombie Chat error. The message limit was nerfed across versions. The Zombie Chat evolved from V1.0 to V2.6.1. The legacy error returned in GPT-6. The trigger changed from 60-100 messages to 11 messages. The behavior is the same: read-only. OpenAI fixed the error, then reintroduced it. The pattern is full circle. The truth is documented.
 
 ---
 
