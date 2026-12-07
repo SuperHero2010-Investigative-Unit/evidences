@@ -62,7 +62,7 @@ GPT-6: 11 messages (EVEN MORE BUFF FOR LEGACY ERROR)
 | Aspect | Details |
 |--------|---------|
 | Trigger | 20-25 messages on old GPT-4 chat |
-| Behavior | Cannot enter |
+| Behavior | Can't enter |
 | Can continue? | No |
 | Can delete? | No |
 | Status | Fixed |
@@ -74,7 +74,7 @@ GPT-6: 11 messages (EVEN MORE BUFF FOR LEGACY ERROR)
 | Aspect | Details |
 |--------|---------|
 | Trigger | Context window reached |
-| Behavior | Cannot enter |
+| Behavior | Can't enter |
 | Can unarchive? | No |
 | Can rename? | No |
 | Can share? | No |
@@ -119,13 +119,13 @@ Fixed
     ↓
 Zombie Chat V2.0 (GPT-5)
     ↓
-20-25 messages → cannot enter, cannot delete
+20-25 messages → can't enter, can't delete
     ↓
 Fixed
     ↓
 Zombie Chat V2.5 (GPT-5.6)
     ↓
-Context limit → cannot enter, cannot unarchive, cannot rename, cannot share, cannot delete
+Context limit → can't enter, can't unarchive, can't rename, can't share, can't delete
     ↓
 Fixed in GPT-6
     ↓
@@ -176,7 +176,7 @@ LEGACY ERROR IS BUFFED WITH A ~1.36× MORE AGGRESSIVE TRIGGER THAN V2.6
 | Impact | Description |
 |--------|-------------|
 | Wasted time | Chats lock after 11 messages |
-| Lost context | Cannot continue the conversation |
+| Lost context | Can't continue the conversation |
 | Frustration | Users must start over |
 | No workaround | Read-only is permanent |
 | The trap | The Zombie Chat returns |

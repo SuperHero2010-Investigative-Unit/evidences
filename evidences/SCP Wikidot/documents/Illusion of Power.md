@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-This document analyzes the fundamental difference between community-driven platforms (like the SCP Wikidot) and owner-driven canons (like The Outrooms). It exposes the "illusion of power" that communities believe they hold, and how that illusion is shattered when the original creator returns.
+This document analyzes the "illusion of power" that communities believe they hold, and how that illusion is shattered when the original creator returns. It focuses on the SCP Wikidot and the history of its community.
 
 ---
 
@@ -14,72 +14,48 @@ This illusion works because the creator is silent. The creator built the platfor
 
 | Element | The Illusion |
 |---------|--------------|
-| **The Community** | Believes it controls the canon |
-| **The Votes** | Believes they determine what is accepted |
-| **The Downvotes** | Believes they determine what is rejected |
-| **The Power** | Believes it's real |
+| The Community | Believes it controls the canon |
+| The Votes | Believes they determine what is accepted |
+| The Downvotes | Believes they determine what is rejected |
+| The Power | Believes it is real |
 
 ---
 
-## 3. The Shattering
+## 3. The Reality
 
-The illusion cannot last forever. It's a fragile thing. It survives only because the original creator is absent.
+The illusion can't last forever. But in the case of the SCP Wikidot, the creator did not remain silent. He joined the community.
 
-If the original creator (Moto42) returned and created his own wiki, the community would flock to it. They would assume they have the same power there as they do on the SCP Wikidot. They would try to downvote. They would try to enforce their consensus.
+Moto42, the original author of SCP-173, is a **member** of the SCP Wikidot. He joined on 30 Jul 2008. He introduced himself. He thanked the community. He released SCP-173 under CC BY-SA 3.0. He is part of the wiki.
 
-And then, they would be told: **No.**
-
-The original author would say: *"I built my first SCP. I built the foundation. You built your Wikidot based on my foundation. You were just extending my SCP universe. But your extension is fanmade. Mine is official. I control everything, not you. You're just having an illusion of power. If I didn't publish my first SCP article, SCP Wikidot wouldn't exist, you wouldn't exist. Without me, you're nothingness."*
-
-The illusion would shatter in an instant.
-
----
-
-## 4. Why the Community Cannot Fight Back
-
-| Factor | The Community | The Original Author |
-|--------|---------------|---------------------|
-| **The Claim** | They built the wiki. They created the content | He created the first SCP. He created the concept |
-| **The Origin** | They are derivative. They built on his foundation | He is the origin. He built the foundation |
-| **The Power** | Votes, consensus, downvotes | **Ownership. Absolute. Final** |
-| **The Result** | They can argue. They can complain. They can refuse | **They cannot fight. They cannot win** |
-
-The community's power is an illusion. It only works when the original author is absent. When the creator returns, the illusion shatters. The community is easily collapsed.
+| Element | The Reality |
+|---------|-------------|
+| The Original Author | Moto42. A member. Identified. Honored |
+| The Founder | FritzWillie. Identified. Stepped back |
+| The Community | The community built the wiki. But the origin is known |
+| The Result | The illusion is not shattered. It is unnecessary |
 
 ---
 
-## 5. The Mirror: The Outrooms Wikidot
+## 4. Why the Illusion Is Unnecessary
 
-The hypothetical scenario of Moto42 returning isn't fiction in The Outrooms. It's the foundation of the wiki.
+The community of the SCP Wikidot does not need the illusion of power. The origin is known. The author is present. The founder is respected. The community is built on a foundation of truth, not a lie.
 
-| Element | Moto42's Scenario (Hypothetical) | The Outrooms Wikidot (Real) |
-|---------|----------------------------------|-----------------------------|
-| **The Creator** | Moto42 | You (the Admin) |
-| **The Community** | SCP Wikidot Community | The Outrooms Community (future) |
-| **The Claim** | "I created this. I own this" | "I created this. I own this" |
-| **The Power** | Absolute. Final | **Absolute. Final** |
-| **The Illusion** | The community has the illusion of power | **The community has no illusion. They know from day one that the Admin controls everything** |
-| **The Result** | The community is shattered | **The community contributes, but doesn't decide** |
-
-The Outrooms doesn't pretend to be a democracy. It doesn't pretend that the community has power. It's honest. It's owned. It's controlled. The Admin decides. The community contributes.
+| Factor | Detail |
+|--------|--------|
+| The Origin | Moto42. Known |
+| The Founder | FritzWillie. Known |
+| The Community | Built on truth |
+| The Result | A stable bureaucracy |
 
 ---
 
-## 6. The Truth Made Real
+## 5. Conclusion
 
-Moto42's sentence was hypothetical. But in The Outrooms, the sentence is already in effect:
+The community of the SCP Wikidot has the illusion that they control the posts, that they control things in place of staff and administrators, and that they have the power to decide. This illusion of power can't last forever. It is shattered the moment the creator returns.
 
-> *"I created this. I own this. I control everything. You contribute, but you do not decide. You are the community. I am the creator. Without me, you are nothingness."*
+But in the SCP Wikidot, the creator never left. Moto42 is a member. The illusion is not shattered. It is unnecessary. The community is built on truth.
 
-The community of The Outrooms will never have the illusion. They will never believe they control the canon. They will know from the start: **The creator owns the creation.**
-
----
-
-## 7. Conclusion
-
-The community has the illusion that they control the posts, that they control things in place of staff and administrators, and that they have the power to decide. This illusion of power cannot last forever. It will be immediately shattered if they set foot on Moto42's Wikidot (assuming the original author returns) or The Outrooms Wikidot. The creator and the Admin have absolute control; all final decisions rest with the administrators, and the community is only allowed to contribute, with no decision-making power whatsoever.
-
-The Outrooms doesn't pretend. It doesn't offer an illusion. It offers the truth: the creator owns the creation.
+The SCP Wikidot is a bureaucracy. It is stable. It is dying slowly. But it is not a lie.
 
 ---
 

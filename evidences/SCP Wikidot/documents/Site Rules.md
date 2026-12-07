@@ -47,7 +47,7 @@ This is the foundational rule. It's intentionally broad and subject to interpret
 
 | Rule | Implication | Critical Analysis |
 |------|-------------|-------------------|
-| **Voting** | You can vote for any reason, but brigading is prohibited | This sounds fair, but the definition of "brigading" is vague. Staff can interpret it broadly to suppress dissent |
+| **Voting** | Users can vote for any reason, but brigading is prohibited | This sounds fair, but the definition of "brigading" is vague. Staff can interpret it broadly to suppress dissent |
 | **Comments** | Must be respectful, no trolling or personal attacks | Reasonable in theory, but enforcement is inconsistent. The threshold for "disrespect" isn't clearly defined |
 | **Arguments** | Allowed, but must be calm and civil | This is used to silence strong dissent. "Calm and civil" is subjective and can be weaponized |
 | **Inclusivity** | Hate speech and slurs aren't tolerated | This is the only rule that is consistently and reasonably enforced |
@@ -56,7 +56,7 @@ This is the foundational rule. It's intentionally broad and subject to interpret
 
 | Rule | Implication | Critical Analysis |
 |------|-------------|-------------------|
-| **Posting Articles** | Low-quality articles are discouraged, staff may ask you to stop | "Low-quality" is subjective. This gives staff the power to censor content they personally dislike |
+| **Posting Articles** | Low-quality articles are discouraged, staff may ask user to stop | "Low-quality" is subjective. This gives staff the power to censor content they personally dislike |
 | **Object Classes** | All SCP articles must use one of the approved standard Object Classes. Custom classes are heavily discouraged and rejected by community voting | Authors can't create new classes. Even if a custom class fits perfectly, the community will downvote it if it looks redundant. The system is rigid and stifles creativity |
 | **Explained Class** | Explained-class SCPs must include the `-EX` suffix. This is a formatting standard enforced by staff and the community. There are no exceptions in practice | This is redundant and absurd. The class already says "Explained". The suffix adds nothing except arbitrary compliance |
 | **Plagiarism** | Strictly prohibited, results in deletion | This is reasonable and necessary |
@@ -68,8 +68,8 @@ This is the foundational rule. It's intentionally broad and subject to interpret
 
 | Rule | Implication | Critical Analysis |
 |------|-------------|-------------------|
-| **Staff Requests** | You must comply | This gives staff unchecked authority. There is no mechanism to challenge unreasonable requests |
-| **Appealing** | You may appeal to a different staff member | This is a facade. The decision is still made by staff. There is no independent review |
+| **Staff Requests** | User must comply | This gives staff unchecked authority. There is no mechanism to challenge unreasonable requests |
+| **Appealing** | User may appeal to a different staff member | This is a facade. The decision is still made by staff. There is no independent review |
 | **Ended Discussions** | Don't continue a stopped conversation | This is used to silence dissent. Once staff says "stop", the conversation is over regardless of validity |
 
 ### IV. Disciplinary Process
@@ -111,7 +111,7 @@ The escalation path is:
 
 | Rule | Implication | Critical Analysis |
 |------|-------------|-------------------|
-| **Offsite behavior** | Can affect your standing on the wiki | This is surveillance, not governance. The wiki monitors users outside of its platform |
+| **Offsite behavior** | Can affect user's standing on the wiki | This is surveillance, not governance. The wiki monitors users outside of its platform |
 | **Major community spaces** | Defined as public, SCP-related, frequented by users | This definition is broad enough to include almost any space where SCP is discussed |
 
 ---

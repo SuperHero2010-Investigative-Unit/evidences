@@ -47,7 +47,7 @@ I see this article as a smoking gun, confirming the user-hostile pattern I have 
 | **No Real Choice** | Users are forced to accept ads, regardless of their wishes |
 | **Power Imbalance** | Corporations use their wealth to crush open-source projects |
 | **Profit-Driven** | Facebook prioritizes ad revenue over user experience, above all else |
-| **Surveillance** | Facebook's ad model is built on tracking and profiling, and they won't let you escape |
+| **Surveillance** | Facebook's ad model is built on tracking and profiling, and they won't let user escapes |
 
 ---
 

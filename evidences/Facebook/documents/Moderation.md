@@ -22,10 +22,10 @@ Facebook uses machine learning models to identify content (e.g., nudity or gore)
 
 **Severity: EXTREME. This is automated tyranny.**
 
-Facebook's AI makes decisions without understanding nuance. **It can't distinguish between educational content and harmful content.** It makes mistakes, and those mistakes have real consequences for creators and users. Your content is being judged by a machine that doesn't understand context, intent, or nuance.
+Facebook's AI makes decisions without understanding nuance. **It can't distinguish between educational content and harmful content.** It makes mistakes, and those mistakes have real consequences for creators and users. User's content is being judged by a machine that doesn't understand context, intent, or nuance.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a machine's arbitrary decision
+- **Due Process Violation:** User have a right to a fair hearing, not a machine's arbitrary decision
 - **Arbitrary Enforcement:** Without human review, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -43,7 +43,7 @@ Facebook's AI makes decisions without understanding nuance. **It can't distingui
 If human reviewers are inconsistent or biased, the AI will learn and amplify those biases. **This system isn't designed to be fair. It is designed to be efficient.** It will systematically discriminate against certain types of content and creators.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a biased machine
+- **Due Process Violation:** User have a right to a fair hearing, not a biased machine
 - **Discriminatory Enforcement:** AI that learns from biased decisions will perpetuate discrimination
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -58,10 +58,10 @@ If human reviewers are inconsistent or biased, the AI will learn and amplify tho
 
 **Severity: EXTREME. This is a sham appeal.**
 
-The process is opaque, slow, and the outcome is uncertain. **The "human review" is likely automated or superficial.** This isn't a real appeal. It is a performance designed to give you false hope.
+The process is opaque, slow, and the outcome is uncertain. **The "human review" is likely automated or superficial.** This isn't a real appeal. It is a performance designed to give user false hope.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair and timely hearing
+- **Due Process Violation:** User have a right to a fair and timely hearing
 - **Arbitrary Enforcement:** Without a real appeals process, enforcement is arbitrary and unfair
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -76,10 +76,10 @@ The Community Standards are global in scope but don't provide details on how the
 
 **Severity: EXTREME. This is a blank check for censorship.**
 
-The vagueness of the rules gives Facebook enormous discretion. **You can violate a policy you didn't even know existed, with no clear, objective criteria for what is prohibited.** This isn't a rule of law, it is a rule of whims.
+The vagueness of the rules gives Facebook enormous discretion. **User can violate a policy user didn't even know existed, with no clear, objective criteria for what is prohibited.** This isn't a rule of law, it is a rule of whims.
 
 **Why this is illegal:**
-- **Due Process Violation:** You can't be punished for violating rules you don't know exist
+- **Due Process Violation:** User can't be punished for violating rules user doesn't know exist
 - **Arbitrary Enforcement:** Without clear criteria, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 

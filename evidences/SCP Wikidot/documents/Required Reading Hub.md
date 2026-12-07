@@ -34,12 +34,12 @@ The page is organized into four categories:
 
 | Document | Purpose |
 |----------|---------|
-| **Site Rules** | You must know and understand the rules. Ignorance isn't an excuse |
+| **Site Rules** | User must know and understand the rules. Ignorance isn't an excuse |
 | **Guide for Newcomers** | Introduction to the Foundation and the wiki |
 | **Official Anti-Harassment Policy** | Code of conduct for all community spaces |
 | **FAQ** | Frequently asked questions about the SCP universe and site |
 
-> *"You will be expected to know and understand the rules of the wiki. Being ignorant of a rule does not excuse you if you break it."*
+> *"User will be expected to know and understand the rules of the wiki. Being ignorant of a rule does not excuse user if user breaks it."*
 
 This is a strong statement. It places the burden of knowledge on the user, not the staff.
 
@@ -50,11 +50,11 @@ This is a strong statement. It places the burden of knowledge on the user, not t
 | Document | Purpose |
 |----------|---------|
 | **How to Write an SCP** | Covers concept development, clinical tone, humanoids, formatting |
-| **How to Post Your Art** | Image hosting, CSS formatting, artist pages |
+| **How to Post User's Art** | Image hosting, CSS formatting, artist pages |
 | **The Greenlight Policy** | Explanation of the Greenlight forum policy |
 | **Creative Commons License** | All contributions are licensed under CC BY-SA 3.0 |
 
-> *"Read this before writing your first article."*
+> *"Read this before writing user's first article."*
 
 This is a clear expectation. Authors are expected to educate themselves before contributing.
 
@@ -75,7 +75,7 @@ This is a clear expectation. Authors are expected to educate themselves before c
 
 | Lesson | Implication |
 |--------|-------------|
-| **Rules are mandatory** | You must know them |
+| **Rules are mandatory** | User must know them |
 | **Writing is structured** | There is a specific format |
 | **Critique is required** | Greenlights are needed |
 | **Licensing is strict** | All contributions are shared under CC BY-SA |

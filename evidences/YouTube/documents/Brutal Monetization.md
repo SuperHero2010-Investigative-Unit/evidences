@@ -54,13 +54,13 @@ YouTube has doubled the barriers to entry. This isn't about quality. This is abo
 
 **What This Really Means:**
 
-You can't take a break. You can't have a slow month. **You must constantly perform or lose your revenue.** This isn't a partnership. This is a treadmill designed to burn you out.
+User can't take a break. User can't have a slow month. **User must constantly perform or lose user's revenue.** This isn't a partnership. This is a treadmill designed to burn user out.
 
 **Who is Affected:** **All YPP creators, including pre-2027 channels.**
 
 **Why This is Brutal:**
 - **Unrelenting Pressure:** Creators are forced to constantly produce content
-- **No Breaks:** Even a short pause can cost you your revenue
+- **No Breaks:** Even a short pause can cost user their revenue
 - **Burnout:** This requirement is designed to push creators to exhaustion
 - **No Grandfathering:** Even established channels aren't safe from this requirement
 

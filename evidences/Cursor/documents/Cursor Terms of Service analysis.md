@@ -78,7 +78,7 @@ The Cursor Terms of Service (TOS) is a standard legal document that governs the 
 - This directly aligns with my experience: being blocked after 1 message, with no warning or explanation
 
 **Relevance to My Experience/Investigation:**
-- This clause doesn't excuse deceptive practices, but it does allow them to lock you out with no recourse
+- This clause doesn't excuse deceptive practices, but it does allow them to lock user out with no recourse
 - The "1 message → 31-day lockout" isn't a violation of TOS, it's **permitted by TOS**
 
 **Verdict: Allows Cursor's Lockout Policy**

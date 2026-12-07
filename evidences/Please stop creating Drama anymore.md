@@ -26,6 +26,8 @@ Stop creating drama. Stop ignoring users. Stop denying evidence. Stop punishing 
 
 ---
 
+*("You" pronoun here is telling the companies, not users)*
+
 ## What You Should Stop
 
 | Stop | Reason |

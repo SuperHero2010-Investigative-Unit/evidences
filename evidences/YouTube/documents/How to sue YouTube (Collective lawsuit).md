@@ -210,27 +210,27 @@ This document provides a roadmap for creators and users who have been harmed by 
 
 | Tactic | Description |
 |--------|-------------|
-| **Account Termination** | YouTube may terminate your account to silence you |
-| **Demonetization** | YouTube may demonetize your channel |
-| **Shadow Banning** | YouTube may reduce your reach |
+| **Account Termination** | YouTube may terminate user's account to silence user |
+| **Demonetization** | YouTube may demonetize user's channel |
+| **Shadow Banning** | YouTube may reduce user's reach |
 | **Legal Threats** | YouTube may threaten legal action |
-| **Privacy Violations** | YouTube may collect and use your data against you |
-| **Gaslighting** | YouTube may deny your claims and blame you |
+| **Privacy Violations** | YouTube may collect and use user's data against user |
+| **Gaslighting** | YouTube may deny user's claims and blame user |
 
 ### 7.2. How to Fight Against Retaliation
 
 | Tactic | How to Fight Back |
 |--------|-------------------|
-| **Document Everything** | Save all communications, emails, and screenshots. This is your evidence |
-| **Use Multiple Platforms** | Don't rely solely on YouTube. Use other platforms to share your story |
+| **Document Everything** | Save all communications, emails, and screenshots. This is user's evidence |
+| **Use Multiple Platforms** | Don't rely solely on YouTube. Use other platforms to share user's story |
 | **Stay Anonymous** | If possible, use a pseudonym or legal representative to file the case |
-| **Contact Media** | Share your story with journalists who cover tech and consumer rights |
+| **Contact Media** | Share user's story with journalists who cover tech and consumer rights |
 | **File Regulatory Complaints** | File complaints with the FTC, EU regulators, and consumer protection agencies |
 | **Use Legal Protection** | Work with lawyers who specialize in class actions and consumer protection |
 | **Build a Community** | Connect with other affected creators. Strength in numbers |
 | **Stay Calm and Professional** | Don't engage in threats or harassment. Stick to the evidence |
 | **Prepare for a Long Fight** | Legal battles can take years. Be prepared |
-| **Have a Backup Plan** | Don't rely on YouTube for your income. Diversify your revenue streams |
+| **Have a Backup Plan** | Don't rely on YouTube for user's income. Diversify user's revenue streams |
 
 ---
 

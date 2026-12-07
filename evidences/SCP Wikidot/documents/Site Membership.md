@@ -66,7 +66,7 @@
 |------|---------|
 | **Rule Zero** | Don't be a dick |
 | **No vandalism** | Don't change others' articles without permission |
-| **No roleplaying** | Don't act like you live in the SCP universe |
+| **No roleplaying** | Don't act like user lives in the SCP universe |
 | **No generative AI** | ChatGPT, Midjourney, etc. are banned |
 
 ### Rights Agent Notice
@@ -75,7 +75,7 @@
 
 | Implication | Meaning |
 |-------------|---------|
-| **Legal authorization** | Staff can act on your behalf |
+| **Legal authorization** | Staff can act on user's behalf |
 | **DMCA and legal action** | Staff can remove infringing content |
 
 ---

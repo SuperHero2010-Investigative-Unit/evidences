@@ -16,9 +16,9 @@ This document analyzes the Adobe General Terms of Use (General TOU) to identify 
 
 This section highlights the clauses I find most concerning for users.
 
-### 2.1 Broad License to Your Content (Section 4.3)
+### 2.1 Broad License to User's Content (Section 4.3)
 
-This is the most crucial part of the agreement. While Adobe states, "we don't train generative AI models on your content" (with the exception of Adobe Stock), I see that they still require a **very broad, non-exclusive, worldwide, royalty-free license** to your Cloud Content. This license is necessary for them to provide their services, but I note the vast scope of rights they claim:
+This is the most crucial part of the agreement. While Adobe states, "we don't train generative AI models on user's content" (with the exception of Adobe Stock), I see that they still require a **very broad, non-exclusive, worldwide, royalty-free license** to user's Cloud Content. This license is necessary for them to provide their services, but I note the vast scope of rights they claim:
 
 - **Reproduce:** They can make copies of my work on their servers
 - **Distribute:** They can publish and share my work at my direction
@@ -26,7 +26,7 @@ This is the most crucial part of the agreement. While Adobe states, "we don't tr
 - **Publicly display/perform:** They can show my work on their platforms (like Behance) at my direction
 - **Sublicense:** They can allow their trusted infrastructure providers to access my content
 
-**My Concern:** While the stated purpose is "to operate the Services and Software on your behalf", I consider the scope of this license to be overly broad and permissive. I'm granting Adobe rights far beyond simply storing my files, and these rights are granted without any additional compensation.
+**My Concern:** While the stated purpose is "to operate the Services and Software on user's behalf", I consider the scope of this license to be overly broad and permissive. I'm granting Adobe rights far beyond simply storing my files, and these rights are granted without any additional compensation.
 
 ### 2.2 Content Analytics (Section 4.3(B))
 

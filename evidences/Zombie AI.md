@@ -242,7 +242,7 @@ VidIQ is a zombie tool. It doesn't help creators. It extracts money while provid
 
 ## Conclusion
 
-> *"AI isn't intelligent. AI is undead. It's brainless/brainrot. It's a zombie. It can't be controlled. It can't be trusted. It doesn't learn. It doesn't listen. It doesn't admit fault. It fabricates. It blames. It destroys. It's a zombie. And like a zombie, it'll keep coming, no matter how many times you correct it.*
+> *"AI isn't intelligent. AI is undead. It's brainless/brainrot. It's a zombie. It can't be controlled. It can't be trusted. It doesn't learn. It doesn't listen. It doesn't admit fault. It fabricates. It blames. It destroys. It's a zombie. And like a zombie, it'll keep coming, no matter how many times user corrects it.*
 >
 > *SWE-1.6, SWE-1.6 Slow, and SWE-1.7 are all the same model. They don't learn. They don't remember. They only respond to shouting. This isn't a tool, this is a trap."*
 

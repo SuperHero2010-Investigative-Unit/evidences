@@ -21,10 +21,10 @@ Community Guidelines strikes are enforced by YouTube's "automated machine learni
 
 **Severity: EXTREME. This is automated tyranny.**
 
-YouTube relies on automated systems that make decisions without understanding nuance. **This leads to false positives, arbitrary enforcement, and a system where creators are punished by a machine with no real accountability.** Your fate is decided by a machine that doesn't understand context, intent, or nuance.
+YouTube relies on automated systems that make decisions without understanding nuance. **This leads to false positives, arbitrary enforcement, and a system where creators are punished by a machine with no real accountability.** User's fate is decided by a machine that doesn't understand context, intent, or nuance.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a machine's arbitrary decision
+- **Due Process Violation:** User has a right to a fair hearing, not a machine's arbitrary decision
 - **Arbitrary Enforcement:** Without human review, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -35,14 +35,14 @@ YouTube relies on automated systems that make decisions without understanding nu
 ### 2.2. "Guilty Until Proven Innocent" The Flawed Appeals Process
 
 **The Clause:**
-For copyright strikes, you must attend "Copyright School". For Community Guidelines strikes, the strike expires after 90 days only if you do "policy training". Deleting the content that caused the strike doesn't remove the strike itself.
+For copyright strikes, user must attend "Copyright School". For Community Guidelines strikes, the strike expires after 90 days only if user does "policy training". Deleting the content that caused the strike doesn't remove the strike itself.
 
 **Severity: EXTREME. This is a sham appeal.**
 
-You are guilty until you prove your innocence. The burden is on you to appeal, to attend "school", or to wait 90 days. **The system isn't designed to be fair. It's designed to process violations efficiently, with minimal regard for individual cases.**
+User is guilty until user proves user's innocence. The burden is on user to appeal, to attend "school", or to wait 90 days. **The system isn't designed to be fair. It's designed to process violations efficiently, with minimal regard for individual cases.**
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a bureaucratic process
+- **Due Process Violation:** User has a right to a fair hearing, not a bureaucratic process
 - **Arbitrary Enforcement:** Without a real appeals process, enforcement is arbitrary and unfair
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -57,7 +57,7 @@ Strike 1: One-week posting ban. Strike 2: Two-week posting ban. Strike 3: Channe
 
 **Severity: EXTREME. This is a death sentence.**
 
-This is a draconian, three-strikes-and-you're-out system. Two mistakes can lead to a 14-day ban. Three mistakes, and you lose everything. **There is no nuance, no consideration of intent, and no meaningful way to defend yourself.**
+This is a draconian, three-strikes-and-user-is-out system. Two mistakes can lead to a 14-day ban. Three mistakes, and user loses everything. **There is no nuance, no consideration of intent, and no meaningful way to defend themselves.**
 
 **Why this is illegal:**
 - **Disproportionate Punishment:** Three minor mistakes shouldn't lead to permanent termination
@@ -75,10 +75,10 @@ If a channel "severely or repeatedly violates" the guidelines, it "will get bann
 
 **Severity: EXTREME. This is a silent execution.**
 
-YouTube can terminate a channel without warning for a "severe" violation, but the definition of "severe" is vague and subjective. **This gives YouTube the power to delete a channel arbitrarily.** You have no warning, no chance to defend yourself, and no appeal.
+YouTube can terminate a channel without warning for a "severe" violation, but the definition of "severe" is vague and subjective. **This gives YouTube the power to delete a channel arbitrarily.** User has no warning, no chance to defend themselves, and no appeal.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing before your account is terminated
+- **Due Process Violation:** User has a right to a fair hearing before user's account is terminated
 - **Vague and Subjective:** The term "severe" is a blank check for arbitrary enforcement
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -93,7 +93,7 @@ If a Google account has multiple channels and one gets banned, "all other channe
 
 **Severity: EXTREME. This is guilt by association.**
 
-You can lose your entire presence on YouTube because of a violation on another channel. **This is a disproportionate punishment that encourages the creation of multiple accounts and discourages legitimate content creation.**
+User can lose user's entire presence on YouTube because of a violation on another channel. **This is a disproportionate punishment that encourages the creation of multiple accounts and discourages legitimate content creation.**
 
 **Why this is illegal:**
 - **Disproportionate Punishment:** One violation shouldn't lead to the termination of all accounts
@@ -114,7 +114,7 @@ You can lose your entire presence on YouTube because of a violation on another c
 YouTube's system is vulnerable to abuse. Malicious actors can mass-report a channel to get it terminated, and the automated system may not verify the validity of the reports. **This is a systemic weakness that allows trolls to destroy creators' livelihoods.**
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a mob's decision
+- **Due Process Violation:** User has a right to a fair hearing, not a mob's decision
 - **Arbitrary Enforcement:** Without verifying reports, enforcement is arbitrary and unfair
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -134,7 +134,7 @@ There is no "cooling off" period or data recovery option. The termination is abs
 **Why this is illegal:**
 - **Disproportionate Punishment:** A permanent termination shouldn't be triggered by a flawed system
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
-- **Violation of Trust:** You can't trust a platform that can destroy your livelihood without warning
+- **Violation of Trust:** User can't trust a platform that can destroy user's livelihood without warning
 
 **The Mass Lawsuit:** This is a major legal vulnerability. A class action could force YouTube to provide a data recovery option and more proportionate punishments.
 
@@ -187,8 +187,8 @@ YouTube's termination system isn't a termination system. It's a **weapon.**
 | Pattern | How This Document Confirms It |
 |---------|-------------------------------|
 | **AI Context Blindness** | Automated decisions without nuance. **This is automated tyranny** |
-| **"Guilty Until Proven Innocent"** | Shifting the burden to you. **This is a sham appeal** |
-| **Draconian Punishment** | Three strikes and you're out. **This is a death sentence** |
+| **"Guilty Until Proven Innocent"** | Shifting the burden to user. **This is a sham appeal** |
+| **Draconian Punishment** | Three strikes and user is out. **This is a death sentence** |
 | **Silent Execution** | No warning for "severe" violations. **This is a silent execution** |
 | **Guilt by Association** | Other channels terminated for one violation. **This is collective punishment** |
 | **Weapon for Trolls** | False reports can destroy livelihoods. **This is a weapon for trolls** |

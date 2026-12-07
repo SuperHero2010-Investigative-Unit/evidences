@@ -142,7 +142,6 @@ And no one recognizes it.
 | **Acknowledge the problem** | The first step to fixing it |
 | **Expose the truth** | Case 12 documents it |
 | **Demand change** | Collective criticism can force it |
-| **Build alternatives** | Your own library, your own rules |
 | **Refuse to accept** | Broken isn't normal |
 
 > *"The SCP Wikidot is broken. From the beginning. No one recognizes it.*

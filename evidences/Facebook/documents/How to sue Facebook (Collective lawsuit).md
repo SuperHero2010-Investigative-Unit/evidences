@@ -135,7 +135,7 @@ This document provides a roadmap for users who have been harmed by Facebook's (M
 |----------|----------------|
 | **Termination Notices** | Save all emails and screenshots |
 | **Support Communications** | Save all email and chat logs with Meta support |
-| **Data Reports** | Request data from Facebook (Download Your Information) |
+| **Data Reports** | Request data from Facebook (Download User's Information) |
 | **Appeal Denials** | Save screenshots of paywall or denial |
 | **Biometric Data Notices** | Save any notices about biometric data collection |
 
@@ -180,27 +180,27 @@ This document provides a roadmap for users who have been harmed by Facebook's (M
 
 | Tactic | Description |
 |--------|-------------|
-| **Account Termination** | Meta may terminate your account to silence you |
-| **Shadow Banning** | Meta may reduce your reach |
+| **Account Termination** | Meta may terminate user's account to silence user |
+| **Shadow Banning** | Meta may reduce user's reach |
 | **Legal Threats** | Meta may threaten legal action |
-| **Privacy Violations** | Meta may collect and use your data against you |
-| **Gaslighting** | Meta may deny your claims and blame you |
-| **Support Blocking** | Meta may block you from customer support |
+| **Privacy Violations** | Meta may collect and use user's data against user |
+| **Gaslighting** | Meta may deny user's claims and blame user |
+| **Support Blocking** | Meta may block user from customer support |
 
 ### How to Fight Against Retaliation
 
 | Tactic | How to Fight Back |
 |--------|-------------------|
-| **Document Everything** | Save all communications, emails, and screenshots. This is your evidence |
-| **Use Multiple Platforms** | Don't rely solely on Meta. Use other platforms to share your story |
+| **Document Everything** | Save all communications, emails, and screenshots. This is user's evidence |
+| **Use Multiple Platforms** | Don't rely solely on Meta. Use other platforms to share user's story |
 | **Stay Anonymous** | If possible, use a pseudonym or legal representative to file the case |
-| **Contact Media** | Share your story with journalists who cover tech and consumer rights |
+| **Contact Media** | Share user's story with journalists who cover tech and consumer rights |
 | **File Regulatory Complaints** | File complaints with the FTC, EU regulators, and consumer protection agencies |
 | **Use Legal Protection** | Work with lawyers who specialize in class actions and consumer protection |
 | **Build a Community** | Connect with other affected users. Strength in numbers |
 | **Stay Calm and Professional** | Don't engage in threats or harassment. Stick to the evidence |
 | **Prepare for a Long Fight** | Legal battles can take years. Be prepared |
-| **Have a Backup Plan** | Don't rely on Meta for your income or communication. Diversify |
+| **Have a Backup Plan** | Don't rely on Meta for user's income or communication. Diversify |
 | **Use the Paywall Against Meta** | Document the fact that appeals are paywalled. This is evidence of discrimination |
 
 ---

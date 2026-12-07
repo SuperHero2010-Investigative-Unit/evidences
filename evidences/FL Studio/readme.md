@@ -108,7 +108,7 @@ The Terms of Use state that Image-Line may require government-issued identificat
 | Claim | Reality | Discrepancy |
 |-------|---------|-------------|
 | "Fully functionable" free version | can't open saved projects | False |
-| "Try before you buy" | You can try but can't save and return | Misleading |
+| "Try before you buy" | User can try but can't save and return | Misleading |
 | "Lifetime Free Updates" | Not available during Payment Plan | Misleading |
 | "Buy once, own forever" | Requires purchase to access saved work | Contextually misleading |
 

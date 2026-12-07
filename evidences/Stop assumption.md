@@ -1,3 +1,5 @@
+*(Although "You" pronoun here is telling the ones that fought against me, it can be used to warn the users)*
+
 # Stop assumption
 
 ## Overview

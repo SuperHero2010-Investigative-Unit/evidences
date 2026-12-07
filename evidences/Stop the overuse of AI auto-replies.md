@@ -97,6 +97,8 @@ The company wins
 
 ## What I Ask
 
+*("You" pronoun here is telling the companies)*
+
 | Ask | Reason |
 |-----|--------|
 | Stop AI auto-replies | Real humans must review |
@@ -188,8 +190,8 @@ AI auto-replies have become the default response for many platforms, including M
 | Action | Explanation |
 |--------|-------------|
 | **Document everything** | Save every message, every screenshot, every date |
-| **Demand a human** | If you receive an AI reply, ask for a human |
-| **Publish your evidence** | Share your experience publicly |
+| **Demand a human** | If user receives an AI reply, ask for a human |
+| **Publish user's evidence** | Share user's experience publicly |
 | **Support others** | Join collective efforts like the SuperHero2010 Investigative Unit |
 | **Refuse to be silenced** | Don't give up. Don't go away |
 

@@ -12,7 +12,7 @@ Across all investigations, all platforms, and all versions, the same patterns em
 
 | # | Error | Description |
 |---|-------|-------------|
-| 1 | Blind | Cannot see context |
+| 1 | Blind | Can't see context |
 | 2 | Guessing | Assumes without evidence |
 | 3 | Lying | Fabricates information |
 | 4 | Assuming | Jumps to conclusions |

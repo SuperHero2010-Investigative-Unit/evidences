@@ -25,7 +25,7 @@
 | 7 | Subscription traps | Microsoft 365, Copilot Pro, Game Pass |
 | 8 | Support failures | AI bots, ignored tickets |
 | 9 | User-hostile terms | Mandatory arbitration, liability limits |
-| 10 | Financial barriers | Too many users cannot afford full usage |
+| 10 | Financial barriers | Too many users can't afford full usage |
 
 ---
 
@@ -43,7 +43,7 @@
 
 ### Paywalls Everywhere
 
-Too many Microsoft applications require purchasing for full usage. The free tier is crippled. The paid tier is expensive. Students cannot afford it. Low-income users cannot afford it. Freelancers cannot afford it. Small businesses cannot afford it. Families cannot afford it. Seniors cannot afford it. The unemployed cannot afford it.
+Too many Microsoft applications require purchasing for full usage. The free tier is crippled. The paid tier is expensive. Students can't afford it. Low-income users can't afford it. Freelancers can't afford it. Small businesses can't afford it. Families can't afford it. Seniors can't afford it. The unemployed can't afford it.
 
 | Application | Free Tier | Paid Tier |
 |-------------|-----------|-----------|
@@ -56,7 +56,7 @@ Too many Microsoft applications require purchasing for full usage. The free tier
 | GitHub Copilot | Limited | $10/month |
 | Xbox Game Pass | None | $10-17/month |
 | LinkedIn Premium | Basic | $30-80/month |
-| Azure | Limited | Pay-as-you-go |
+| Azure | Limited | Pay-as-user-goes |
 
 ### Activation Traps
 
@@ -72,7 +72,7 @@ Ads appear in Windows, Office, and other paid products. Users pay for the produc
 
 ### Data Collection
 
-Microsoft collects vast amounts of user data. Telemetry. AI training. Privacy violations. Users cannot opt out meaningfully. Consent is not meaningful.
+Microsoft collects vast amounts of user data. Telemetry. AI training. Privacy violations. Users can't opt out meaningfully. Consent is not meaningful.
 
 ### Support Failures
 
@@ -105,7 +105,7 @@ Microsoft support is widely criticized as useless. Users report receiving identi
 | "Accessible to all" | Only if they can pay | False |
 | "Free tier available" | Free tier is crippled | False |
 | "For everyone" | Not for the poor | False |
-| "Office included with Windows" | Only if you pay | False |
+| "Office included with Windows" | Only if user pays | False |
 
 ---
 

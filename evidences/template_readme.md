@@ -1,4 +1,4 @@
-<!-- This is the standard template. You can use this template or use it as reference, you can create your own readme.md but it must fit the organization -->
+<!-- This is the standard template. User can use this template or use it as reference, user can create user's own readme.md but it must fit the organization -->
 # Case [number]: [Case name]
 
 ## Case Overview
@@ -6,7 +6,7 @@
 | Aspect | Details |
 |--------|---------|
 | **Target** | [Company name] − [Product name] |
-| **Version** | [Enter your version, write "Any version" if issues aren't fixed] |
+| **Version** | [Enter version, write "Any version" if issues are happening across versions or unknown] |
 | **Investigation Period** | [Start date] − [End date] |
 | **Status** | [Published/Not Yet] | <!-- Set any status -->
 | **Charges** | [Brief summary of charges] |
@@ -32,7 +32,7 @@
 | 3 | `filename.md` | Markdown | [Description] |
 
 ---
-<!-- You should choose key findings or key errors documented -->
+<!-- User should choose key findings or key errors documented -->
 ## Key Findings
 
 <!-- Split to sections with "###" -->

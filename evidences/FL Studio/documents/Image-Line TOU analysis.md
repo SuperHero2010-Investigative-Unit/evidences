@@ -30,7 +30,7 @@ This clause is clear and upfront in the legal document. However, the issue isn't
 > *"These free versions allow the User to evaluate the Software... In general these versions contain the primary functionalities and are fully functionable."*
 
 **Analysis:**
-A software that lets you create but not reopen your work isn't "fully functionable". This is a misleading claim that sets false expectations.
+A software that lets user creates but not reopen user's work isn't "fully functionable". This is a misleading claim that sets false expectations.
 
 **Verdict:** Misleading marketing.
 
@@ -66,7 +66,7 @@ This follows the same pattern: user can use it, but user can't save it. It's a d
 > *"Image Line reserves the right to require valid government-issued identification to verify account ownership... Image Line will not grant access to any account unless the requesting party can be positively identified as the rightful owner."*
 
 **Analysis:**
-Framed as security, but it gives Image Line the power to **withhold access** to user's own projects indefinitely if they deem your verification insufficient.
+Framed as security, but it gives Image Line the power to **withhold access** to user's own projects indefinitely if they deem user's verification insufficient.
 
 **Verdict:** Excessive control over user data.
 
@@ -78,7 +78,7 @@ Framed as security, but it gives Image Line the power to **withhold access** to 
 > *"If you cancel your Payment Plan... Image Line does not guarantee that the same pricing or terms will remain available upon restarting a Payment Plan."*
 
 **Analysis:**
-If you pause or cancel, you could lose your progress and be forced to pay higher prices later. This discourages users from pausing even when necessary.
+If user paused or cancelled, user could lose user's progress and be forced to pay higher prices later. This discourages users from pausing even when necessary.
 
 **Verdict:** Designed to trap users in continuous payment.
 

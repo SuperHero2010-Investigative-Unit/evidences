@@ -21,7 +21,7 @@
 | 3 | Hidden Meter | Meter exists but is inaccessible through normal UI, only via direct link |
 | 4 | Gaslighting Emails | "You were setting up Pro but didn't finish" when I never started a Pro setup |
 | 5 | Staff Deflection | @milichab (staff): "Upgrade to $20". No apology, no explanation |
-| 6 | Usage web | Hidden, you should go to [this link](https://cursor.com/dashboard/usage) |
+| 6 | Usage web | Hidden, go to [this link](https://cursor.com/dashboard/usage) |
 
 ---
 

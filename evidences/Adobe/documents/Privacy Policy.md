@@ -7,13 +7,13 @@
 | **Document** | Adobe Privacy Policy |
 | **Company** | Adobe Inc. |
 | **Last Updated** | October 24, 2025 |
-| **My Assessment** | This isn't a privacy policy. This is a **permission slip for Adobe to steal your data, your identity, and your creative work.** Adobe has crafted a document that gives them unlimited access to your personal information, your content, and your biometric data; all while claiming to "protect your privacy". **This is a lie. This is a trap. This is war** |
+| **My Assessment** | This isn't a privacy policy. This is a **permission slip for Adobe to steal user's data, user's identity, and user's creative work.** Adobe has crafted a document that gives them unlimited access to user's personal information, user's content, and user's biometric data; all while claiming to "protect user's privacy". **This is a lie. This is a trap. This is war** |
 
 ---
 
 ## 2. The Severity: Why Adobe is Underestimating the Law
 
-Adobe has made a fatal mistake. They think they can collect, analyze, and monetize your data without consequences. They are wrong. **Courts, regulators, and the public are turning against such surveillance capitalism.** Their arrogance is their vulnerability.
+Adobe has made a fatal mistake. They think they can collect, analyze, and monetize user's data without consequences. They are wrong. **Courts, regulators, and the public are turning against such surveillance capitalism.** Their arrogance is their vulnerability.
 
 ### 2.1. Overcollection of Personal Information
 
@@ -27,12 +27,12 @@ Adobe collects an excessive amount of personal information, including:
 
 **Severity: EXTREME. This is surveillance.**
 
-Adobe collects everything about you. Your name, your location, your face, your voice, your work. **They have no need for this data. They just want it.** They are building a permanent digital profile of you.
+Adobe collects everything about user. User's name, user's location, user's face, user's voice, user's work. **They have no need for this data. They just want it.** They are building a permanent digital profile of user.
 
 **Why this is illegal:**
 - **Violates GDPR Article 5:** Data minimization; data should be adequate, relevant, and limited to what is necessary
 - **Violates CCPA:** Excessive data collection without meaningful consent
-- **Violates Basic Privacy:** You have a right to privacy. Adobe is ignoring it
+- **Violates Basic Privacy:** User has a right to privacy. Adobe is ignoring it
 
 **The Mass Lawsuit:** Adobe's data collection is a violation of privacy laws in the EU, U.S., and beyond. A class action could force Adobe to stop collecting unnecessary data and pay billions in damages. **They are underestimating the law.**
 
@@ -43,16 +43,16 @@ Adobe collects everything about you. Your name, your location, your face, your v
 **The Policy:**
 *"Subject to your opt-out rights, we may perform analytics with Cloud Content to help us understand how our users are using our Services and Software."*
 
-**Severity: EXTREME. This is a hidden tax on your creativity.**
+**Severity: EXTREME. This is a hidden tax on user's creativity.**
 
-You are automatically enrolled in Content Analytics. Adobe profits from analyzing your content without your explicit consent. **They aren't asking. They are taking.**
+User is automatically enrolled in Content Analytics. Adobe profits from analyzing user's content without user's explicit consent. **They aren't asking. They are taking.**
 
 **Why this is illegal:**
 - **Violates GDPR Article 7:** Consent must be freely given, specific, informed, and unambiguous. Opt-out isn't consent
 - **Violates ePrivacy Directive:** The Directive requires consent for such processing
 - **Deceptive Practice:** Users aren't informed of this practice
 
-**The Mass Lawsuit:** Adobe is profiting from your data without your consent. A class action could force them to switch to an opt-in system and pay damages.
+**The Mass Lawsuit:** Adobe is profiting from user's data without user's consent. A class action could force them to switch to an opt-in system and pay damages.
 
 ---
 
@@ -63,7 +63,7 @@ Human review of Cloud Content may occur when content is flagged as illegal or ab
 
 **Severity: SEVERE. This is a violation of trust.**
 
-Adobe employees can view your content without your explicit consent. **This isn't privacy. This is surveillance by humans.**
+Adobe employees can view user's content without user's explicit consent. **This isn't privacy. This is surveillance by humans.**
 
 **Why this is illegal:**
 - **Violates GDPR Article 6:** Lack of lawfulness of processing
@@ -81,12 +81,12 @@ Adobe transfers personal information to the U.S. and India.
 
 **Severity: EXTREME. This is a data loophole.**
 
-Adobe sends your data to countries with weaker privacy protections. **Your data isn't safe. It's being shipped around the world.**
+Adobe sends user's data to countries with weaker privacy protections. **User's data isn't safe. It's being shipped around the world.**
 
 **Why this is illegal:**
 - **Violates GDPR Chapter V:** Cross-border transfers must be adequately protected
 - **Schrems II:** The Privacy Shield framework was invalidated. SCCs may be insufficient
-- **U.S. Surveillance:** Your data may be subject to U.S. surveillance laws
+- **U.S. Surveillance:** User's data may be subject to U.S. surveillance laws
 
 **The Mass Lawsuit:** This is a major legal vulnerability. A class action could force Adobe to stop transferring data to unsafe jurisdictions.
 
@@ -95,11 +95,11 @@ Adobe sends your data to countries with weaker privacy protections. **Your data 
 ### 2.5. Excessive Data Retention
 
 **The Policy:**
-Adobe retains personal information for "ten years after your last interaction".
+Adobe retains personal information for "ten years after user's last interaction".
 
 **Severity: EXTREME. This is a permanent data prison.**
 
-Adobe keeps your data for a decade. Even after you stop using their services, they keep your information. **You can't escape.**
+Adobe keeps user's data for a decade. Even after user stops using their services, they keep user's information. **User can't escape.**
 
 **Why this is illegal:**
 - **Violates GDPR Article 5:** Storage limitation, data shouldn't be kept longer than necessary
@@ -116,7 +116,7 @@ Adobe processes biometric identifiers (faceprints, voiceprints) when users use c
 
 **Severity: EXTREME. This is a biometric theft.**
 
-Adobe is collecting your face and voice. This is among the most sensitive data you have. **They are taking your identity.**
+Adobe is collecting user's face and voice. This is among the most sensitive data user has. **They are taking user's identity.**
 
 **Why this is illegal:**
 - **Violates GDPR Article 9:** Biometric data is a special category of data requiring explicit consent
@@ -164,19 +164,19 @@ Adobe's Privacy Policy isn't a protection. It's a **permission slip for surveill
 
 | Pattern | How This Policy Confirms It |
 |---------|-----------------------------|
-| **Data Collection** | Collects everything about you. **This is surveillance** |
-| **Opt-Out Trap** | You are automatically enrolled. **This is deception** |
-| **Human Review** | Employees view your content. **This is a violation of trust** |
-| **Cross-Border Transfer** | Your data is shipped to unsafe countries. **This is a loophole** |
-| **Excessive Retention** | Your data is kept for a decade. **This is a prison** |
-| **Biometric Theft** | Your face and voice are collected. **This is identity theft** |
+| **Data Collection** | Collects everything about user. **This is surveillance** |
+| **Opt-Out Trap** | User is automatically enrolled. **This is deception** |
+| **Human Review** | Employees view user's content. **This is a violation of trust** |
+| **Cross-Border Transfer** | User's data is shipped to unsafe countries. **This is a loophole** |
+| **Excessive Retention** | User's data is kept for a decade. **This is a prison** |
+| **Biometric Theft** | User's face and voice are collected. **This is identity theft** |
 | **Children's Data** | Data collected from children without proper consent. **This is illegal** |
 
 ---
 
 ## 5. My Conclusion
 
-**I conclude that the Adobe Privacy Policy is a weapon designed to exploit your data, your identity, and your creativity.** This isn't a privacy policy. It's a **permission slip for surveillance and exploitation.**
+**I conclude that the Adobe Privacy Policy is a weapon designed to exploit user's data, user's identity, and user's creativity.** This isn't a privacy policy. It's a **permission slip for surveillance and exploitation.**
 
 **Adobe is underestimating the law. They are underestimating the mass of lawsuits. They think they are untouchable. They are wrong.**
 

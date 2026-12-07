@@ -21,10 +21,10 @@ YouTube has made a fatal mistake. They think they can control content through au
 
 **Severity: EXTREME. This is automated tyranny.**
 
-YouTube's AI makes decisions without understanding nuance. Appeals are denied in minutes, suggesting they aren't reviewed by humans. **This isn't moderation. This is automated punishment.** You are being judged by a machine that doesn't understand context, intent, or nuance.
+YouTube's AI makes decisions without understanding nuance. Appeals are denied in minutes, suggesting they aren't reviewed by humans. **This isn't moderation. This is automated punishment.** User is being judged by a machine that doesn't understand context, intent, or nuance.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair hearing, not a machine's arbitrary decision
+- **Due Process Violation:** User has a right to a fair hearing, not a machine's arbitrary decision
 - **Arbitrary Enforcement:** Without human review, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -112,12 +112,12 @@ YouTube has changed its policies on election misinformation multiple times, reve
 
 **Severity: EXTREME. This is arbitrary rule-making.**
 
-YouTube's policies aren't based on a consistent ethical framework. They change based on political and business pressures. **This undermines the legitimacy of the entire moderation system.** You can't trust a system that changes the rules whenever it suits them.
+YouTube's policies aren't based on a consistent ethical framework. They change based on political and business pressures. **This undermines the legitimacy of the entire moderation system.** User can't trust a system that changes the rules whenever it suits them.
 
 **Why this is illegal:**
 - **Arbitrary Enforcement:** Without consistent policies, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
-- **Violation of Trust:** You can't trust a system that changes the rules at will
+- **Violation of Trust:** User can't trust a system that changes the rules at will
 
 **The Mass Lawsuit:** This is a major legal vulnerability. A class action could force YouTube to provide consistent, transparent policies.
 
@@ -152,7 +152,7 @@ YouTube's platform is a vector for radicalization, exploitation, and abuse. **Th
 
 **Why this is illegal:**
 - **Consumer Protection Violations:** YouTube is failing to protect its users
-- **Violation of Trust:** You can't trust a platform that profits from harmful content
+- **Violation of Trust:** User can't trust a platform that profits from harmful content
 - **Corporate Responsibility Violations:** YouTube is failing to meet its obligations to users
 
 **The Mass Lawsuit:** This is a major legal vulnerability. A class action could force YouTube to take effective action against harmful content.
@@ -171,7 +171,7 @@ YouTube's AI systems are pattern-matching engines that can be easily fooled. **T
 **Why this is illegal:**
 - **Arbitrary Enforcement:** Without reliable AI, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
-- **Violation of Trust:** You can't trust a system that is so easily fooled
+- **Violation of Trust:** User can't trust a system that is so easily fooled
 
 **The Mass Lawsuit:** This is a major legal vulnerability. A class action could force YouTube to improve its AI systems or provide human review.
 

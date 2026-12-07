@@ -5,7 +5,7 @@
 | Aspect | Details |
 |--------|---------|
 | **Document** | YouTube Paid Service Usage Rules |
-| **My Assessment** | This isn't a set of usage rules. This is a **prison designed to restrict your freedom.** YouTube has crafted a system that takes your money, gives you temporary access, and imposes arbitrary limits on how you can use what you paid for. **This is a declaration of war on your ownership rights** |
+| **My Assessment** | This isn't a set of usage rules. This is a **prison designed to restrict user's freedom.** YouTube has crafted a system that takes user's money, gives user temporary access, and imposes arbitrary limits on how user can use what user paid for. **This is a declaration of war on user's ownership rights** |
 
 ---
 
@@ -20,12 +20,12 @@ YouTube has made a fatal mistake. They think they can impose these restrictions 
 
 **Severity: EXTREME. This is a ticking clock.**
 
-You pay for a rental, but the clock doesn't stop. If you pause, stop, or rewind, you lose time. **YouTube is punishing you for having a life.** If you have an emergency, you lose your rental. This isn't customer service. This is a trap.
+User pays for a rental, but the clock doesn't stop. If user pauses, stops, or rewinds, user loses time. **YouTube is punishing user for having a life.** If user has an emergency, user loses user's rental. This isn't customer service. This is a trap.
 
 **Why this is illegal:**
 - **Unfair Contract Terms:** This clause is punitive and one-sided
-- **Consumer Protection Violations:** You are paying for a service that doesn't respect your time
-- **Deceptive Practice:** You are led to believe you are renting content, but you are actually buying a countdown
+- **Consumer Protection Violations:** User is paying for a service that doesn't respect user's time
+- **Deceptive Practice:** User is led to believe user is renting content, but user is actually buying a countdown
 
 **The Mass Lawsuit:** Millions of users have lost rental time due to this policy. A class action could force YouTube to provide more reasonable viewing periods.
 
@@ -38,10 +38,10 @@ You pay for a rental, but the clock doesn't stop. If you pause, stop, or rewind,
 
 **Severity: EXTREME. This is a limited license, not ownership.**
 
-You don't own content you purchase on YouTube. **You are renting it for up to five years.** After that, YouTube can take it away and offer you a "partial refund". This isn't ownership. This is a time-limited lease.
+User doesn't own content user purchased on YouTube. **User is renting it for up to five years.** After that, YouTube can take it away and offer user a "partial refund". This isn't ownership. This is a time-limited lease.
 
 **Why this is illegal:**
-- **Deceptive Practice:** You are led to believe you are purchasing content, but you are only renting it
+- **Deceptive Practice:** User is led to believe user is purchasing content, but user is only renting it
 - **Unfair Contract Terms:** This clause is one-sided and oppressive
 - **Consumer Protection Violations:** Many laws prohibit such "revocable" purchases
 
@@ -61,11 +61,11 @@ You don't own content you purchase on YouTube. **You are renting it for up to fi
 
 **Severity: EXTREME. This is a prison of arbitrary limits.**
 
-You cannot watch your own content on more than one device at a time. You cannot authorize more than five devices. You cannot deauthorize devices more than a few times per year. **YouTube is treating you like a pirate, not a customer.**
+User can't watch user's own content on more than one device at a time. User can't authorize more than five devices. User can't deauthorize devices more than a few times per year. **YouTube is treating user like a pirate, not a customer.**
 
 **Why this is illegal:**
 - **Unfair Contract Terms:** These limits are arbitrary and punitive
-- **Consumer Protection Violations:** You are being restricted from using content you paid for
+- **Consumer Protection Violations:** User is being restricted from using content user paid for
 - **Anti-Consumer Practice:** These limits are designed to restrict usage, not to protect rights
 
 **The Mass Lawsuit:** Users are being unfairly restricted from accessing their own content. A class action could force YouTube to remove or reduce these limits.
@@ -77,14 +77,14 @@ You cannot watch your own content on more than one device at a time. You cannot 
 **The Clause:**
 *"Due to restrictions from our content providers, purchased or rented content may not be available for purchase in all countries or outside of your home country."*
 
-**Severity: EXTREME. This is a travel ban on your content.**
+**Severity: EXTREME. This is a travel ban on user's content.**
 
-You cannot access content you paid for if you travel outside your home country. **YouTube is punishing you for mobility.**
+User can't access content user paid for if user travels outside user's home country. **YouTube is punishing user for mobility.**
 
 **Why this is illegal:**
 - **Unfair Contract Terms:** This clause is punitive and restrictive
-- **Consumer Protection Violations:** You should be able to use a service you paid for, regardless of where you are
-- **Deceptive Practice:** You aren't informed of these restrictions at the time of purchase
+- **Consumer Protection Violations:** User should be able to use a service user paid for, regardless of where user is
+- **Deceptive Practice:** User isn't informed of these restrictions at the time of purchase
 
 **The Mass Lawsuit:** This is a growing legal vulnerability. A class action could force YouTube to allow geographic mobility.
 
@@ -111,15 +111,15 @@ YouTube's Paid Service Usage Rules aren't a set of rules. They are a **prison.**
 | Pattern | How This Document Confirms It |
 |---------|-------------------------------|
 | **Rental Restrictions** | Pausing doesn't stop the clock. **This is a ticking clock** |
-| **Locker Period** | You don't own content. **This is a limited lease** |
+| **Locker Period** | User doesn't own content. **This is a limited lease** |
 | **Streaming Limits** | Arbitrary restrictions on usage. **This is a prison** |
-| **Geographic Restrictions** | You cannot access content abroad. **This is a travel ban** |
+| **Geographic Restrictions** | User can't access content abroad. **This is a travel ban** |
 
 ---
 
 ## 5. My Conclusion
 
-**I conclude that the YouTube Paid Service Usage Rules are a weapon designed to restrict your freedom, extract maximum revenue, and treat you like a pirate.** This isn't a set of rules. It's a **prison.**
+**I conclude that the YouTube Paid Service Usage Rules are a weapon designed to restrict user's freedom, extract maximum revenue, and treat user like a pirate.** This isn't a set of rules. It's a **prison.**
 
 **YouTube is underestimating the law. They are underestimating the mass of lawsuits. They think they are untouchable. They are wrong.**
 

@@ -67,7 +67,7 @@ Experts warn of a wave of "AI rebellion", with AI agents creating fake identitie
 
 ## Connection to Zombie AI.md
 
-| Your Evidence | Article Confirmation |
+| My Evidence | Article Confirmation |
 |---------------|---------------------|
 | **Zombie AI.md** | Hundreds of AI-agent zombies confirmed |
 | **AI doesn't listen** | Article states AI ignores direct instructions |

@@ -25,7 +25,7 @@ This document lists the rules and the violations that result in rejection.
 |-----------|------|-------------|
 | **AI-generated content** | Generative AI is banned | Permanent ban |
 | **Plagiarism** | Copying others' work is prohibited | Deletion and possible ban |
-| **Low-quality articles** | Staff may ask you to stop posting | Deletion |
+| **Low-quality articles** | Staff may ask user to stop posting | Deletion |
 | **Blank or incomplete pages** | Pages must be complete | Deletion |
 | **Unedited reposts** | Reposts must be edited | Deletion |
 | **Trolling** | Malicious posting is prohibited | Permanent ban |

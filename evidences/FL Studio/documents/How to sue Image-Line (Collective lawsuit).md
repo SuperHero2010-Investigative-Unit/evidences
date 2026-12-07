@@ -17,8 +17,8 @@ This section outlines the potential legal violations Image-Line may have committ
 | Marketing Claim | Reality | Violation |
 |-----------------|---------|-----------|
 | "Fully functionable" free version | Can't open saved projects | False representation |
-| "Try before you buy" | You can't save and return to your work | Misleading |
-| "Evaluate the Software" | You can't evaluate your own workflow | Misleading |
+| "Try before you buy" | User can't save and return to user's work | Misleading |
+| "Evaluate the Software" | User can't evaluate user's own workflow | Misleading |
 
 **Legal Basis:**
 - EU Unfair Commercial Practices Directive (2005/29/EC)
@@ -42,10 +42,10 @@ This section outlines the potential legal violations Image-Line may have committ
 
 | Clause | Why It May Be Unfair |
 |--------|----------------------|
-| Ownership of trial projects used commercially | Image-Line claims your work if you make money from it |
-| Government ID required for account access | Excessive barrier to accessing your own data |
+| Ownership of trial projects used commercially | Image-Line claims user's work if user makes money from it |
+| Government ID required for account access | Excessive barrier to accessing user's own data |
 | Limitation of liability to $0 for free users | Free users have no legal recourse |
-| Payment Plan uncertainty | You can lose progress and face higher prices later |
+| Payment Plan uncertainty | User can lose progress and face higher prices later |
 | Belgian governing law | Prevents users from suing in their home country |
 
 **Legal Basis:**
@@ -175,7 +175,7 @@ The **strongest claim** is **False Advertising / Unfair Commercial Practices** b
 3. **Collect data**:
    - User name (or pseudonym)
    - Country of residence
-   - Description of experience (when did you get locked out, how much time/money did you invest?)
+   - Description of experience (when did user get locked out, how much time/money did user invest?)
    - Screenshots/video evidence (optional but helpful)
    - Email address (for follow-up)
 
@@ -304,16 +304,16 @@ If a lawsuit isn't feasible, consider filing complaints with regulatory bodies:
 - Country of Residence: ____________________
 
 ## Experience
-- Which version of FL Studio did you use? (Free / Paid / Payment Plan)
-- When did you first use FL Studio? (Approximate date)
-- Did you create and save projects in the free version? (Yes / No)
-- Were you locked out of your projects? (Yes / No)
-- Please describe your experience: ____________________
-- Did you pay for FL Studio? (Yes / No)
-- If yes, did you encounter issues after paying? (Yes / No)
+- Which version of FL Studio did user use? (Free / Paid / Payment Plan)
+- When did user first use FL Studio? (Approximate date)
+- Did user create and save projects in the free version? (Yes / No)
+- Were user locked out of user's projects? (Yes / No)
+- Please describe user's experience: ____________________
+- Did user pay for FL Studio? (Yes / No)
+- If yes, did user encounter issues after paying? (Yes / No)
 - Please describe any issues after paying: ____________________
-- Are you willing to participate in a collective lawsuit? (Yes / No)
-- Do you have any evidence (screenshots, videos, etc.)? (Yes / No)
+- Are user willing to participate in a collective lawsuit? (Yes / No)
+- Do user have any evidence (screenshots, videos, etc.)? (Yes / No)
 ```
 
 ### Appendix B: Key Evidence Checklist

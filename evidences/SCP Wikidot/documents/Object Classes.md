@@ -39,11 +39,11 @@
 
 | Class | Definition | Key Distinction |
 |-------|------------|-----------------|
-| **Apollyon** | Cannot be contained, world-ending threat | Expected to breach containment |
+| **Apollyon** | Can't be contained, world-ending threat | Expected to breach containment |
 | **Archon** | Could be contained, but best left uncontained | Choose not to contain |
 | **Argus** | Contained by another organization | Delegated containment |
 | **Cernunnos** | Could be contained, but not for practical/ethical reasons | Choose not to contain |
-| **Ticonderoga** | Cannot be contained, but doesn't need to be | Uncontainable but harmless |
+| **Ticonderoga** | Can't be contained, but doesn't need to be | Uncontainable but harmless |
 
 ---
 

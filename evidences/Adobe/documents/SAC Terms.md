@@ -9,7 +9,7 @@
 | **Document** | Adobe Subscription and Cancellation Terms |
 | **Company** | Adobe Inc. |
 | **Last Updated** | June 18, 2024 |
-| **My Assessment** | This isn't a contract. This is a **financial trap designed to enslave you to Adobe's ecosystem**. They have crafted a system that locks you in, penalizes you for leaving, and extracts as much money as possible. **This is a declaration of financial war against you** |
+| **My Assessment** | This isn't a contract. This is a **financial trap designed to enslave user to Adobe's ecosystem**. They have crafted a system that locks user in, penalizes user for leaving, and extracts as much money as possible. **This is a declaration of financial war against user** |
 
 ---
 
@@ -20,11 +20,11 @@ Adobe has made a fatal mistake. They think these terms are bulletproof. They are
 ### 2.1. Automatic Renewal by Default
 
 **The Clause:**
-Subscriptions will **"automatically renew each month without notice until you cancel"** (or annually, depending on the plan).
+Subscriptions will **"automatically renew each month without notice until user cancels"** (or annually, depending on the plan).
 
 **Severity: EXTREME. This is a silent robbery.**
 
-Adobe puts the burden on you to remember to cancel. If you forget, they keep charging you. There is no reminder, no warning. **They are counting on your forgetfulness.**
+Adobe puts the burden on user to remember to cancel. If user forgets, they keep charging user. There is no reminder, no warning. **They are counting on user's forgetfulness.**
 
 **Why this is illegal:**
 - **Unfair Contract Terms:** Many jurisdictions require clear, prominent notice of renewal
@@ -43,11 +43,11 @@ Adobe puts the burden on you to remember to cancel. If you forget, they keep cha
 
 **Severity: EXTREME. This is a ransom fee.**
 
-Adobe charges you 50% of your remaining contract to leave. This is a **punitive barrier** designed to trap you. They aren't encouraging loyalty, they are **holding you hostage.** You can't leave without paying a steep penalty.
+Adobe charges user 50% of user's remaining contract to leave. This is a **punitive barrier** designed to trap user. They aren't encouraging loyalty, they are **holding user hostage.** User can't leave without paying a steep penalty.
 
 **Why this is illegal:**
 - **Unconscionable:** A 50% penalty is grossly disproportionate and designed to punish, not compensate
-- **Barrier to Competition:** This clause makes it prohibitively expensive to leave, locking you into a service you may no longer want
+- **Barrier to Competition:** This clause makes it prohibitively expensive to leave, locking user into a service user may no longer want
 - **Consumer Protection Violations:** Many laws prohibit such excessive penalties
 
 **The Mass Lawsuit:** Users have paid billions in early termination fees. A class action could strike down this clause and force refunds.
@@ -61,7 +61,7 @@ Adobe charges you 50% of your remaining contract to leave. This is a **punitive 
 
 **Severity: SEVERE. This is a trapdoor.**
 
-You have only 14 days to cancel for a full refund. After that, you are locked in. This is a short window designed to trap you.
+User has only 14 days to cancel for a full refund. After that, user is locked in. This is a short window designed to trap user.
 
 **Why this is illegal:**
 - **Unfair Contract Terms:** A 14-day window is unreasonably short for many users
@@ -82,7 +82,7 @@ Adobe is introducing a new, metered cost for AI features. Credits expire each mo
 
 **Why this is illegal:**
 - **Hidden Costs:** Users aren't informed of the full cost of AI features
-- **Unfair Contract Terms:** This is a classic "bait and switch". you buy a subscription, then discover you need to buy credits
+- **Unfair Contract Terms:** This is a classic "bait and switch". User buys a subscription, then discover user needs to buy credits
 - **Consumer Protection Violations:** This practice may violate laws against deceptive pricing
 
 **The Mass Lawsuit:** This is a new and growing trap. A class action could force Adobe to be transparent about the true cost of AI features.
@@ -92,11 +92,11 @@ Adobe is introducing a new, metered cost for AI features. Credits expire each mo
 ### 2.5. Subscription Suspension
 
 **The Clause:**
-If a payment method fails, Adobe may suspend your subscription.
+If a payment method fails, Adobe may suspend user's subscription.
 
 **Severity: SEVERE. This is a disruption tactic.**
 
-A simple payment error can cause a disruption of your work. Adobe isn't forgiving, they are punitive.
+A simple payment error can cause a disruption of user's work. Adobe isn't forgiving, they are punitive.
 
 **Why this is illegal:**
 - **Disproportionate:** A single payment error shouldn't cause a complete disruption
@@ -109,14 +109,14 @@ A simple payment error can cause a disruption of your work. Adobe isn't forgivin
 ### 2.6. Academic Eligibility Verification
 
 **The Clause:**
-Adobe **may verify my academic status at any time**. If ineligible, they can move you to a more expensive plan or suspend your account.
+Adobe **may verify my academic status at any time**. If ineligible, they can move user to a more expensive plan or suspend user's account.
 
 **Severity: EXTREME. This is a retrospective trap.**
 
-Even if you were a legitimate student when you signed up, Adobe can retroactively change your pricing years later. **They are using your past against you.**
+Even if user were a legitimate student when user signed up, Adobe can retroactively change user's pricing years later. **They are using user's past against user.**
 
 **Why this is illegal:**
-- **Retroactive Punishment:** You are being punished for a change in status that may not be your fault
+- **Retroactive Punishment:** User is being punished for a change in status that may not be user's fault
 - **Unfair Contract Terms:** This clause is one-sided and oppressive
 - **Consumer Protection Violations:** Many laws prohibit such retroactive changes
 
@@ -128,10 +128,10 @@ Even if you were a legitimate student when you signed up, Adobe can retroactivel
 
 | Adobe's Mistake | The Reality |
 |------------------|-------------|
-| **They think they can trap you** | Courts are striking down automatic renewal clauses |
+| **They think they can trap user** | Courts are striking down automatic renewal clauses |
 | **They think 50% fee is legal** | It's unconscionable and will be struck down |
 | **They think they can hide costs** | Regulators are cracking down on hidden fees |
-| **They think they can retroactively punish you** | Consumer protection laws are clear |
+| **They think they can retroactively punish user** | Consumer protection laws are clear |
 | **They think they can silence critics** | The evidence is public. The outrage is growing |
 
 **Adobe isn't untouchable. They are vulnerable. They are arrogant. They are underestimating the law and the mass of lawsuits that are coming.**
@@ -144,18 +144,18 @@ Adobe's Subscription and Cancellation Terms aren't a contract. They are a **fina
 
 | Pattern | How This Document Confirms It |
 |---------|-------------------------------|
-| **Automatic Renewal** | Charges you without notice. **This is silent robbery** |
-| **50% Fee** | Penalizes you for leaving. **This is a ransom** |
-| **14-Day Window** | Traps you after a short period. **This is a trapdoor** |
+| **Automatic Renewal** | Charges user without notice. **This is silent robbery** |
+| **50% Fee** | Penalizes user for leaving. **This is a ransom** |
+| **14-Day Window** | Traps user after a short period. **This is a trapdoor** |
 | **Generative Credits** | Hides the true cost. **This is a hidden tax** |
-| **Suspension** | Disrupts your work for a simple error. **This is punitive** |
+| **Suspension** | Disrupts user's work for a simple error. **This is punitive** |
 | **Academic Verification** | Allows retroactive punishment. **This is a retrospective trap** |
 
 ---
 
 ## 5. My Conclusion
 
-**I conclude that the Adobe Subscription and Cancellation Terms are a weapon designed to trap users, extract maximum revenue, and punish you for leaving.** This isn't a contract. This is a **financial trap**.
+**I conclude that the Adobe Subscription and Cancellation Terms are a weapon designed to trap users, extract maximum revenue, and punish user for leaving.** This isn't a contract. This is a **financial trap**.
 
 **Adobe is underestimating the law. They are underestimating the mass of lawsuits. They think they are untouchable. They are wrong.**
 

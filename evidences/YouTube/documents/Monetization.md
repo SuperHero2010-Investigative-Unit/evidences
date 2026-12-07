@@ -7,7 +7,7 @@
 | **Document** | YouTube Demonetization: Why It Happens and How to Avoid It |
 | **Source** | VidIQ (a YouTube analytics and optimization tool) |
 | **Date** | Updated March 17, 2026 |
-| **My Assessment** | This isn't a guide. This is a **survival manual for a system designed to exploit and silence creators.** YouTube has built a monetization system that is opaque, inconsistent, and punitive. It's designed to control creators through fear and uncertainty. **This is a declaration of war on your livelihood** |
+| **My Assessment** | This isn't a guide. This is a **survival manual for a system designed to exploit and silence creators.** YouTube has built a monetization system that is opaque, inconsistent, and punitive. It's designed to control creators through fear and uncertainty. **This is a declaration of war on user's livelihood** |
 
 ---
 
@@ -22,10 +22,10 @@ YouTube has four policies that affect monetization, including "Advertiser-friend
 
 **Severity: EXTREME. This is a hidden layer of control.**
 
-YouTube can demonetize you for violating policies you didn't even know existed. **They are moving the goalposts.** There is no clear, objective criteria for what is "advertiser-friendly". This is a system of arbitrary enforcement designed to keep you in a constant state of fear.
+YouTube can demonetize user for violating policies user didn't even know existed. **They are moving the goalposts.** There is no clear, objective criteria for what is "advertiser-friendly". This is a system of arbitrary enforcement designed to keep user in a constant state of fear.
 
 **Why this is illegal:**
-- **Due Process Violation:** You can't be punished for violating rules you don't know exist
+- **Due Process Violation:** User can't be punished for violating rules user doesn't know exist
 - **Arbitrary Enforcement:** Without clear criteria, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -43,7 +43,7 @@ YouTube can demonetize you for violating policies you didn't even know existed. 
 YouTube's AI can't reliably determine intent, and the policy is so vague that it can be applied inconsistently. **This gives YouTube the power to demonetize content arbitrarily based on their interpretation.** They are judge, jury, and executioner.
 
 **Why this is illegal:**
-- **Due Process Violation:** You can't be punished based on subjective interpretation
+- **Due Process Violation:** User can't be punished based on subjective interpretation
 - **Arbitrary Enforcement:** Without clear criteria, enforcement is arbitrary and discriminatory
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -54,14 +54,14 @@ YouTube's AI can't reliably determine intent, and the policy is so vague that it
 ### 2.3. The Weak Appeals Process
 
 **The Clause:**
-You can "request a human review" for demonetized videos. For channel-level demonetization, you must use a "formal appeal form" and wait "30 or more days".
+User can "request a human review" for demonetized videos. For channel-level demonetization, user must use a "formal appeal form" and wait "30 or more days".
 
 **Severity: EXTREME. This is a fake appeal.**
 
-The appeals process is slow, opaque, and the outcome is uncertain. **The "human review" is likely automated.** This isn't a real appeal. It's a performance designed to give you false hope.
+The appeals process is slow, opaque, and the outcome is uncertain. **The "human review" is likely automated.** This isn't a real appeal. It's a performance designed to give user false hope.
 
 **Why this is illegal:**
-- **Due Process Violation:** You have a right to a fair and timely hearing
+- **Due Process Violation:** User has a right to a fair and timely hearing
 - **Arbitrary Enforcement:** Without a real appeals process, enforcement is arbitrary and unfair
 - **Consumer Protection Violations:** This is a deceptive and unfair practice
 
@@ -93,10 +93,10 @@ YouTube can remove a channel from the Partner Program if it doesn't upload "any 
 
 **Severity: EXTREME. This is a threat.**
 
-You can lose monetization not because of a policy violation, but simply because you take a break. **This is a threat designed to pressure creators to stay active, even if they are burned out or need a break.**
+User can lose monetization not because of a policy violation, but simply because user takes a break. **This is a threat designed to pressure creators to stay active, even if they are burned out or need a break.**
 
 **Why this is illegal:**
-- **Consumer Protection Violations:** You shouldn't lose your revenue source simply because you take a break
+- **Consumer Protection Violations:** User shouldn't lose user's revenue source simply because user takes a break
 - **Arbitrary Enforcement:** This is a punitive measure that isn't based on any reasonable standard
 
 **The Mass Lawsuit:** This is a growing legal vulnerability. A class action could force YouTube to remove this punitive inactivity clause.
@@ -110,7 +110,7 @@ As of 2026, creators must disclose "AI-generated voices, faces, or footage" and 
 
 **Severity: SEVERE. This is a new trap.**
 
-The rules are vague, and enforcement is strict. You could be penalized for not properly labeling AI-generated content, even if your use of AI is legitimate.
+The rules are vague, and enforcement is strict. User could be penalized for not properly labeling AI-generated content, even if user's use of AI is legitimate.
 
 **Why this is illegal:**
 - **Vague Rules:** The criteria for what constitutes AI-generated content are unclear

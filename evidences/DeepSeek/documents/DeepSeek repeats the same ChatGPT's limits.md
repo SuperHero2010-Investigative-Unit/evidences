@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document records the repeatation of DeepSeek by copying ChatGPT's limits. It documents the same limits, the possible causes, how it makes community become very angry, the first removal. This is the evidence.
+This document records the repeatation of DeepSeek by copying ChatGPT's limits. It documents the same limits, the possible causes, how it makes community become very angry, and the buffed limit. This is the evidence.
 
 ---
 
@@ -23,7 +23,7 @@ Any inactive chats for over 7 days can no longer continue. Inactive chats become
 
 ### Message:
 
-> Due to insufficient computing resources, long conversations inactive for over 7 days can no longer continue. Start a new chat or export your history to another app.
+> *"Due to insufficient computing resources, long conversations inactive for over 7 days can no longer continue. Start a new chat or export your history to another app."*
 
 Analysis: Their explanation is just a justification. Users are frustrating and angry
 
@@ -73,13 +73,15 @@ However, the imposition of these artificial limits carries several consequences:
 
 ---
 
-## 6. The first removal
+## 6. The buffed limit
 
-Quota system removed: When I got 18% quota remaining, after night, about Dec 5 8 PM to 10 PM; I don't see that quota. Then I try sending a message, it still works, no quota announcement shows, I can continue on active chat. This maybe the quota system is removed. I can't know if they re-add it in the future.
+Quota system removed: When I got 18% quota remaining, after night, about Dec 5 8 PM to 10 PM; I don't see that quota. Then I try sending a message, it still works, no quota announcement shows, I can continue on active chat. This maybe the quota system was removed or it was buffed. I can't know if they re-add it in the future.
 
-This removal is the evidence of DeepSeek is forced to listen because community continuously reported the same issues, or they realized that their quota is so brutal or so commercial.
+This removal/buffed limit is the evidence of DeepSeek is forced to listen because community continuously reported the same issues, or they realized that their quota is so brutal or so commercial.
 
 However, legacy requested features/removals remain: Archived Chats, 6-attempt limit, 7-day inactive chat limit.
+
+Quota limit may not be removed. It might be buffed. User can chat with more quota limit. However, this doesn't completely remove quota system.
 
 ---
 
