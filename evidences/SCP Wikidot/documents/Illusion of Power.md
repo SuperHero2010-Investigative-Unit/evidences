@@ -23,7 +23,7 @@ This illusion works because the creator is silent. The creator built the platfor
 
 ## 3. The Reality
 
-The illusion can't last forever. But in the case of the SCP Wikidot, the creator did not remain silent. He joined the community.
+The illusion can't last forever. But in the case of the SCP Wikidot, the creator didn't remain silent. He joined the community.
 
 Moto42, the original author of SCP-173, is a **member** of the SCP Wikidot. He joined on 30 Jul 2008. He introduced himself. He thanked the community. He released SCP-173 under CC BY-SA 3.0. He is part of the wiki.
 
@@ -32,13 +32,13 @@ Moto42, the original author of SCP-173, is a **member** of the SCP Wikidot. He j
 | The Original Author | Moto42. A member. Identified. Honored |
 | The Founder | FritzWillie. Identified. Stepped back |
 | The Community | The community built the wiki. But the origin is known |
-| The Result | The illusion is not shattered. It is unnecessary |
+| The Result | The illusion isn't shattered. It is unnecessary |
 
 ---
 
 ## 4. Why the Illusion Is Unnecessary
 
-The community of the SCP Wikidot does not need the illusion of power. The origin is known. The author is present. The founder is respected. The community is built on a foundation of truth, not a lie.
+The community of the SCP Wikidot doesn't need the illusion of power. The origin is known. The author is present. The founder is respected. The community is built on a foundation of truth, not a lie.
 
 | Factor | Detail |
 |--------|--------|
@@ -53,9 +53,9 @@ The community of the SCP Wikidot does not need the illusion of power. The origin
 
 The community of the SCP Wikidot has the illusion that they control the posts, that they control things in place of staff and administrators, and that they have the power to decide. This illusion of power can't last forever. It is shattered the moment the creator returns.
 
-But in the SCP Wikidot, the creator never left. Moto42 is a member. The illusion is not shattered. It is unnecessary. The community is built on truth.
+But in the SCP Wikidot, the creator never left. Moto42 is a member. The illusion isn't shattered. It is unnecessary. The community is built on truth.
 
-The SCP Wikidot is a bureaucracy. It is stable. It is dying slowly. But it is not a lie.
+The SCP Wikidot is a bureaucracy. It is stable. It is dying slowly. But it isn't a lie.
 
 ---
 

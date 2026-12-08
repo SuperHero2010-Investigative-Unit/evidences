@@ -48,7 +48,7 @@ This is a useful framing, but it ignores a critical dimension that my investigat
 
 | Article's Implicit Message | My Evidence Shows |
 |----------------------------|-------------------|
-| "Pick the best tool for user's team" | "Pick the tool that doesn't lie to user" |
+| "Pick the best tool for your team" | "Pick the tool that doesn't lie to user" |
 | "Devin killed its $500 plan" | "Devin still traps free users with token-based quotas" |
 | "Cursor has 8-agent parallel execution" | "Cursor still gives free users 1 message → 31-day lockout" |
 | "Copilot split into 3 agents" | "Copilot's policies are still opaque" |

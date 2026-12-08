@@ -113,7 +113,7 @@ Adobe **may verify my academic status at any time**. If ineligible, they can mov
 
 **Severity: EXTREME. This is a retrospective trap.**
 
-Even if user were a legitimate student when user signed up, Adobe can retroactively change user's pricing years later. **They are using user's past against user.**
+Even if user were a legitimate student when user signed up, Adobe could retroactively change user's pricing years later. **They are using user's past against user.**
 
 **Why this is illegal:**
 - **Retroactive Punishment:** User is being punished for a change in status that may not be user's fault

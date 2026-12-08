@@ -6,7 +6,7 @@
 |--------|---------|
 | **Document** | Meta Privacy Policy (Facebook) |
 | **Effective Date** | July 23, 2026 |
-| **My Assessment** | This isn't a privacy policy. This is a **declaration of ownership over user's digital life**. Meta has crafted a document that gives them the right to collect everything users does, say, and create, and use it for their profit. They aren't protecting user's privacy. **They are eliminating it** |
+| **My Assessment** | This isn't a privacy policy. This is a **declaration of ownership over user's digital life**. Meta has crafted a document that gives them the right to collect everything user does, say, and create, and use it for their profit. They aren't protecting user's privacy. **They are eliminating it** |
 
 ---
 
@@ -46,7 +46,7 @@ Meta uses user data to develop and improve AI features, including publicly avail
 
 **Severity: EXTREME. This is AI theft.**
 
-User's content is being used to train Meta's AI systems without user's permission, without user's consent, and without compensation. **They are profiting from user's creativity to build their AI empire, and users gets nothing.**
+User's content is being used to train Meta's AI systems without user's permission, without user's consent, and without compensation. **They are profiting from user's creativity to build their AI empire, and users get nothing.**
 
 **Why this is illegal:**
 - **Violates GDPR:** User's data is being used without proper consent
@@ -64,7 +64,7 @@ User's content is being used to train Meta's AI systems without user's permissio
 
 **Severity: EXTREME. This is surveillance for profit.**
 
-Users aren't a customer. **Users are the product.** Meta sells user's attention and user's data to advertisers. User's entire digital footprint is being used to manipulate users into buying products users doesn't need.
+Users aren't a customer. **Users are the product.** Meta sells user's attention and user's data to advertisers. User's entire digital footprint is being used to manipulate users into buying products users don't need.
 
 **Why this is illegal:**
 - **Violates Privacy:** Users are being tracked across the internet
@@ -100,7 +100,7 @@ Meta sells and shares user's data with hundreds of third parties. User has no co
 
 **Severity: EXTREME. This is a permanent data prison.**
 
-Meta keeps user's data forever. Even after users deletes user's account, they keep user's data. **User can't escape.**
+Meta keeps user's data forever. Even after user deletes user's account, they keep user's data. **User can't escape.**
 
 **Why this is illegal:**
 - **Violates GDPR Article 5:** Data must not be kept longer than necessary

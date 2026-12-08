@@ -61,12 +61,12 @@ While some purposes are legitimate, the "personalized ads" and "measuring perfor
 
 **Severity: EXTREME. This is surveillance for profit.**
 
-User isn't a customer. **User is the product.** Google sells user's attention and user's data to advertisers. User's entire digital footprint is being used to manipulate user into buying products user doesn't need.
+Users aren't a customer. **Users are the product.** Google sells their attention and their data to advertisers. Their entire digital footprint is being used to manipulate users into buying products users don't need.
 
 **Why this is illegal:**
-- **Violates Privacy:** User is being tracked across the internet
+- **Violates Privacy:** Users are being tracked across the internet
 - **Violates Consumer Protection Laws:** This is deceptive and manipulative
-- **Violates GDPR:** The use of user's data for advertising requires explicit consent
+- **Violates GDPR:** The use of their data for advertising requires explicit consent
 
 **The Mass Lawsuit:** This practice is under attack by regulators worldwide. A class action could force Google to change its advertising model.
 

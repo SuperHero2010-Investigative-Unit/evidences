@@ -14,13 +14,13 @@ This confirms that the trial block isn't a technical limitation but a **delibera
 
 > *"You're currently renting FL Studio, with 0 monthly payments remaining until you fully own your FL Studio license."*
 
-This creates urgency: "User is so close to owning it, just pay now". The "0 payments remaining" is misleading; it suggests ownership is imminent, but only if user complete the payment.
+This creates urgency: "User is so close to owning it, just pay now". The "0 payments remaining" is misleading; it suggests ownership is imminent, but only if user completes the payment.
 
 ## 3. The "Lifetime Free Updates" Hook
 
 > *"Buy FL Studio once and own it forever. Every future update is included, free."*
 
-This is presented as a generous offer, but it's a standard feature of the paid version. The page weaponizes this by contrasting it with the trial's limitation: "user can have this if user pay".
+This is presented as a generous offer, but it's a standard feature of the paid version. The page weaponizes this by contrasting it with the trial's limitation: "user can have this if user pays".
 
 ## 4. The "Urgency" Elements
 

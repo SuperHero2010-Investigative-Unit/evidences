@@ -48,7 +48,7 @@ This repository may contain excerpts, screenshots, or references to:
 - Publicly available content
 - Platform rules and policies
 
-These are used for **criticism, comment, and investigative reporting** and are believed to fall under **fair use** or equivalent legal doctrines. If user believe any content infringes on user's rights, please contact the administrator.
+These are used for **criticism, comment, and investigative reporting** and are believed to fall under **fair use** or equivalent legal doctrines. If user believes any content infringes on user's rights, please contact the administrator.
 
 ---
 
