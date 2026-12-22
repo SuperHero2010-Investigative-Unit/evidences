@@ -41,7 +41,7 @@ The article confirms that Devin's bundled SWE-1.7 model **underwhelmed** for dem
 Cursor won the comparison due to its interface and performance with Grok 4.6. However, the article doesn't address:
 
 - Hidden limits (1 message → 31-day lockout)
-- Silent cuts (14 → 1 message over 8 months)
+- Silent cuts (24 → 1 message over 8 months)
 - Gaslighting emails ("You didn't finish Pro setup")
 - Hidden meter (exists but inaccessible)
 

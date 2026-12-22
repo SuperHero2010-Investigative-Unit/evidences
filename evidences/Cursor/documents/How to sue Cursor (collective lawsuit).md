@@ -23,7 +23,7 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Violation:** Cursor has made false claims about its free tier, including "free access" and "unlimited usage", while enforcing hidden limits.
 
 **Evidence:**
-- CSV logs showing message limits dropping from 14 to 1 over 8 months
+- CSV logs showing message limits dropping from 24 to 1 over 8 months
 - Video recordings showing 1 message → 31-day lockout
 - Screenshots of Cursor's marketing materials
 
@@ -95,11 +95,11 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 
 | Evidence Type | Description | Location |
 |---------------|-------------|----------|
-| **CSV Logs** | 6 months of usage data (Nov 2025 − Jul 2026) | `evidences/cursor/documents` |
-| **Video Recordings** | Screen recordings: 2 messages → blocked (June), 1 message → blocked (July) | `evidences/cursor/videos/` |
-| **Email Records** | "Finish upgrading" email, staff deflections | `evidences/cursor/images/` |
-| **TOS Analysis** | Analysis of Cursor's Terms of Service | `evidences/cursor/documents/` |
-| **Charts** | Charts showing limit reduction over time | `evidences/cursor/images/` |
+| **CSV Logs** | 6 months of usage data (Nov 2025 − Jul 2026) | `evidences/Cursor/documents` |
+| **Video Recordings** | Screen recordings: 2 messages → blocked (June), 1 message → blocked (July) | `evidences/Cursor/videos/` |
+| **Email Records** | "Finish upgrading" email, staff deflections | `evidences/Cursor/images/` |
+| **TOS Analysis** | Analysis of Cursor's Terms of Service | `evidences/Cursor/documents/` |
+| **Charts** | Charts showing limit reduction over time | `evidences/Cursor/images/` |
 
 ---
 
@@ -110,7 +110,7 @@ Cursor (Anysphere, Inc.) has been documented engaging in systematic deceptive pr
 **Action:** Identify and recruit individuals who have experienced similar harms.
 
 **Requirements:**
-- Users who were blocked after 1-14 messages
+- Users who were blocked after 1-24 messages
 - Users who received misleading emails
 - Users who were unable to find the meter
 
