@@ -108,11 +108,11 @@ Devin (Cognition AI, Inc.) has been documented engaging in systematic deceptive 
 
 | Evidence Type | Description | Location |
 |---------------|-------------|----------|
-| **Chat Logs** | 7+ TXT files documenting Devin's stubbornness | `evidences/devin/documents` |
-| **Images** | SWE-1.6 wasting quota on non-existent files | `evidences/devin/images/` |
-| **Email Records** | Official Devin responses (AI and human) | `evidences/devin/videos/` |
-| **TOS Analysis** | Old vs new TOS analysis | `evidences/devin/documents/` |
-| **Error Summaries** | 400-word summary of all Devin errors | `evidences/devin/documents/` |
+| **Chat Logs** | 7+ TXT files documenting Devin's stubbornness | `evidences/Devin/documents` |
+| **Images** | SWE-1.6 wasting quota on non-existent files | `evidences/Devin/images/` |
+| **Email Records** | Official Devin responses (AI and human) | `evidences/Devin/videos/` |
+| **TOS Analysis** | Old vs new TOS analysis | `evidences/Devin/documents/` |
+| **Error Summaries** | 400-word summary of all Devin errors | `evidences/Devin/documents/` |
 
 ---
 

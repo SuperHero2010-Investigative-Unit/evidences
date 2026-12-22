@@ -131,7 +131,7 @@ AI auto-replies have become the default response for many platforms, including M
 | **Silence masquerading as support** | AI replies aren't support. They are automated scripts designed to make users go away |
 | **No human engagement** | Users with legitimate concerns are never connected to a human |
 | **Copy-paste culture** | The same response is sent repeatedly, regardless of the user's message |
-| **Indefinite conditions** | Users are told their issue "remains Withheld until all concerns are addressed" — but no concerns are ever specified |
+| **Indefinite conditions** | Users are told their issue "remains Withheld until all concerns are addressed", but no concerns are ever specified |
 | **Wasted time** | Users spend hours, days, or months waiting for a response that never comes |
 | **Emotional toll** | Users feel ignored, disrespected, and powerless |
 

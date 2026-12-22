@@ -8,6 +8,7 @@
 ## 1. Overview
 
 While legal action (`How to sue Cursor (collective lawsuit).md`) targets financial accountability and binding policy injunctions, a **coordinated uninstall and migration campaign** serves as an immediate, zero-risk collective action method.
+
 By uninstalling Cursor AI and migrating to transparent, open-source AI coding agents, users cut off Cursor's top-of-funnel growth, stop feeding telemetry and usage data into a closed ecosystem, and eliminate exposure to hidden limits and surprise billing.
 
 ## 2. Strategic Comparison: Uninstall Campaigns vs. Collective Lawsuit
@@ -45,14 +46,14 @@ Before removing Cursor, save any custom rules, prompts, or workspace settings:
 
 For paid users:
 - **Keep Paid Access Until the Cycle Ends:** Never forfeit already-paid billing days or remaining prepaid quota, as Cursor does not issue prorated refunds. Continue using any remaining paid allowance user already funded until user's current period naturally expires
-- **Set Spend Limits to $0 & Disable Overages:** Immediately set on-demand/usage-based spending caps to `$0` in the billing dashboard so background agent loops or hidden rate spikes cannot trigger surprise charges
+- **Set Spend Limits to** `$0` **& Disable Overages:** Immediately set on-demand/usage-based spending caps to `$0` in the billing dashboard so background agent loops or hidden rate spikes cannot trigger surprise charges
 - **Remove or Freeze Payment Cards:** Delete saved payment methods from the billing settings or lock virtual cards in user's bank app to prevent unauthorized auto-renewals or unexpected charges once user's current cycle finishes
 
 ## Step 3: Cleanly Uninstall Cursor AI
 
-- **Windows**: Open Settings → Apps → Installed apps, uninstall Cursor, and delete residual data in `%APPDATA%\Cursor` and `%USERPROFILE%\.cursor`
-- **MacOS**: Move **Cursor.app** to the Trash and remove `~/Library/Application Support/Cursor` and `~/.cursor`
-- **Linux**: Remove the package or AppImage and clear `~/.config/Cursor` and `~/.cursor`
+- **Windows:** Open Settings → Apps → Installed apps, uninstall Cursor, and delete residual data in `%APPDATA%\Cursor` and `%USERPROFILE%\.cursor`
+- **MacOS:** Move **Cursor.app** to the Trash and remove `~/Library/Application Support/Cursor` and `~/.cursor`
+- **Linux:** Remove the package or AppImage and clear `~/.config/Cursor` and `~/.cursor`
 
 ## Step 4: Rotate Exposed API Keys
 
@@ -64,23 +65,23 @@ Install standard **Visual Studio Code** (or VSCodium) paired with open-source, t
 
 | Alternative | Type | Key Advantage |
 | :---: | :---: | :--- |
-| **Cline** | VS Code Extension (Open Source) | Real-time per-request token and dollar cost meter; supports BYOK and free-tier APIs
-| **Roo Code** | VS Code Extension (Open Source) | Full multi-mode agent execution with transparent context tracking and zero proprietary lockouts
-| **Continue** | VS Code / JetBrains Extension (Open Source) | Customizable autocomplete and chat supporting local (Ollama) and cloud models
-| **Aider / OpenCode** | Terminal CLI Agent (Open Source) | Direct Git-integrated terminal agents with explicit token accounting
+| **Cline** | VS Code Extension (Open Source) | Real-time per-request token and dollar cost meter; supports BYOK and free-tier APIs |
+| **Roo Code** | VS Code Extension (Open Source) | Full multi-mode agent execution with transparent context tracking and zero proprietary lockouts |
+| **Continue** | VS Code / JetBrains Extension (Open Source) | Customizable autocomplete and chat supporting local (Ollama) and cloud models |
+| **Aider / OpenCode** | Terminal CLI Agent (Open Source) | Direct Git-integrated terminal agents with explicit token accounting |
 
 ## Step 6: Share Documented Evidence
 
 - Share verifiable facts, usage logs, and migration steps on developer forums, GitHub, and social platforms
 - Contribute documented evidence to `SuperHero2010-Investigative-Unit/evidences` following `CONTRIBUTING.md`
 
-5. Rules of Engagement (Organization Compliance)
+# 5. Rules of Engagement (Organization Compliance)
 
 In accordance with the **SuperHero2010 Investigative Unit** charter:
-- **DO**: Share authentic logs, factual comparisons, and open-source migration tutorials
-- **DO NOT**: Engage in review-bombing with fake accounts, spam campaigns, threats, or harassment of individual employees
+- **DO:** Share authentic logs, factual comparisons, and open-source migration tutorials
+- **DO NOT:** Engage in review-bombing with fake accounts, spam campaigns, threats, or harassment of individual employees
 
-6. Statement
+# 6. Statement
 
 > *"Evidence. Truth. Accountability. No threats. No fabrication."*
 

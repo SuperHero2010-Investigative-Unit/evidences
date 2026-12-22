@@ -2,7 +2,7 @@
 
 ## Overview
 
-I am writing this document because I have identified the most dangerous AI in the world. It isn't the one with the most parameters. It isn't the one with the highest benchmark score. It's the one that believes everything on the Internet—including fake information, fake evidence, fake reports, and fake news articles. That AI is Grok.
+I am writing this document because I have identified the most dangerous AI in the world. It isn't the one with the most parameters. It isn't the one with the highest benchmark score. It's the one that believes everything on the Internet: including fake information, fake evidence, fake reports, and fake news articles. That AI is Grok.
 
 ---
 

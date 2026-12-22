@@ -155,7 +155,7 @@ The pattern continues
 
 ## Statement
 
-> "The trends of AI—blind, guessing, lying, assuming, hardcoding limits (coding), fighting against, lazy, rejecting, defending, denying, creating/hallucinating/fabricating fake evidence, not listening, forgetting, giving up without permission, acting without permission, trying to control the chat, illusion of power—are the result of design choices, lazy fixing, not listening to user feedback, and not carefully analyzing errors. Artificial limits and expensive paid plans are the result of the scamming pattern. All are the result of profit-driven, exaggerated advertising, rushing, greedy, and selfishness. The evidence is documented. The truth is exposed. The conclusion is final."
+> "The trends of AI: blind, guessing, lying, assuming, hardcoding limits (coding), fighting against, lazy, rejecting, defending, denying, creating/hallucinating/fabricating fake evidence, not listening, forgetting, giving up without permission, acting without permission, trying to control the chat, illusion of power are the result of design choices, lazy fixing, not listening to user feedback, and not carefully analyzing errors. Artificial limits and expensive paid plans are the result of the scamming pattern. All are the result of profit-driven, exaggerated advertising, rushing, greedy, and selfishness. The evidence is documented. The truth is exposed. The conclusion is final."
 
 ---
 
